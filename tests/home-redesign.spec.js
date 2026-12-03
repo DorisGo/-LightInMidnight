@@ -15,6 +15,8 @@ test.beforeEach(async ({ page }) => {
 
 test('home reading, sessions, completion and annual counts stay connected', async ({page}) => {
   await page.goto('/?demo=1')
+  await expect(page.locator('.record-home__header')).toHaveCount(0)
+  await expect(page.locator('.record-home__section h2')).toHaveCSS('font-style','italic')
   const ongoing = page.locator('.reading-row').first()
   const title = await ongoing.locator('.reading-row__title').textContent()
   await ongoing.getByRole('button', {name:'记录今天',exact:true}).click()
@@ -42,7 +44,7 @@ test('home reading, sessions, completion and annual counts stay connected', asyn
 test('new record can be saved from home and reopened in review', async ({page}) => {
   await page.route('**/api/search**', r=>r.abort())
   await page.goto('/')
-  await page.getByRole('button',{name:'新增',exact:true}).click()
+  await page.getByRole('button',{name:'新增记录',exact:true}).click()
   const dialog = page.getByRole('dialog',{name:'新增记录',exact:true})
   await expect(dialog).toBeVisible()
   await dialog.getByRole('textbox').fill('周末散步')

@@ -11,7 +11,7 @@ async function openOffline(page, context) {
   await page.evaluate(() => navigator.serviceWorker.ready.then(() => true))
   await page.reload()
   await context.setOffline(true)
-  await page.getByRole('button', { name: '新增', exact: true }).click()
+  await page.getByRole('button', { name: '新增记录', exact: true }).click()
 }
 
 async function expectDecoded(locator) {

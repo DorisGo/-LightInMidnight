@@ -1,6 +1,5 @@
 .home-page{flex:1;min-height:0;display:flex;flex-direction:column}
 .record-home{flex:1;overflow:auto;padding:26px 22px 24px;scrollbar-gutter:stable}
-.record-home__header{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:17px;font-weight:600;letter-spacing:-.025em}
 .record-home__add{display:inline-flex;align-items:center;justify-content:center;gap:7px;background:var(--accent);color:var(--on-accent);border-radius:5px;padding:11px 15px;font-size:14px;font-weight:400;min-height:44px}
 .record-home__add svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.4}
 .record-home__today{display:flex;align-items:center;justify-content:space-between;margin:22px 0 0}
@@ -85,3 +84,7 @@
 @media(max-width:350px) { .record-home__clock { width: 100%; } }
 .record-clock-dialog { max-width: calc(100% - 12px); padding-inline: 6px; }
 .ren-dial .clock-home__time-digits { color: var(--ink); }
+
+.record-home__today { margin-top: 8px; }
+.record-home__section h2 { font-family: var(--art-serif); font-size: 22px; font-weight: 400; font-style: italic; line-height: 1.35; }
+.record-home__section > span { font-family: var(--art-serif); font-size: 16px; font-weight: 400; font-style: italic; line-height: 1.5; }

@@ -27,7 +27,7 @@ test('language persists across routes and reload, preserves records, and collect
   await expect(page.locator('.reading-row__title').first()).toHaveText(title)
   await expect(page.getByRole('heading', { name: 'Reading' })).toBeVisible()
   await expect(page.locator('.record-home__today h1')).toHaveText(/[A-Za-z]/)
-  await page.getByRole('button', { name: 'Add', exact: true }).click()
+  await page.getByRole('button', { name: 'Add record', exact: true }).click()
   await expect(page.getByRole('dialog', { name: 'Add record' })).toBeVisible()
   await expect(page.getByPlaceholder('Search books, films or music, or enter a title')).toBeVisible()
   await page.getByRole('button', { name: 'Cancel', exact: true }).click()

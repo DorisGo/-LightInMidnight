@@ -20,18 +20,17 @@ export default function Home() {
   const [sheetOpen, setSheetOpen] = useState(false)
   const [preview, setPreview] = useState(null)
   const [dialOpen, setDialOpen] = useState(false)
-  const dialog = useRef(null), addButton = useRef(null)
+  const dialog = useRef(null), home = useRef(null)
   const ongoing = useMemo(() => traces.filter(t => t.span?.status === 'ongoing').sort((a,b) => (a.category === 'book' ? 0 : 1) - (b.category === 'book' ? 0 : 1)), [traces])
   const marked = useMemo(() => new Set(traces.filter(t => t.span?.sessions.includes(todayKey)).map(t => t.id)), [traces, todayKey])
   const dialRecords = useMemo(() => dialStars(traces,now,{todayRing:73,ringStep:6,pastDays:6}).map(point => point.trace).reverse(), [traces,now])
   const year = now.getFullYear()
   const counts = ['book','movie','music'].map(category => annualCollection(traces, year, category).works.length)
   useEffect(() => { if (dialOpen) dialog.current?.showModal() }, [dialOpen])
-  const closeSheet = () => {setSheetOpen(false); addButton.current?.focus()}
+  const closeSheet = () => {setSheetOpen(false); requestAnimationFrame(() => home.current?.querySelector('.clock-home__time')?.focus())}
   return (
     <div className="home-page">
-      <main className="record-home">
-        <header className="record-home__header"><span>Light In Midnight</span><button ref={addButton} className="record-home__add" onClick={() => setSheetOpen(true)}><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v14M3 10h14" /></svg>{translate("新增")}</button></header>
+      <main ref={home} className="record-home">
         <div className="record-home__today"><div><h1>{now.toLocaleDateString(uiLocale(), {month:'long',day:'numeric',weekday:'long'})}</h1><p>{year}</p></div></div>
         <div className="record-home__clock"><RecordDial traces={traces} now={now} onAdd={() => setSheetOpen(true)} onSelect={setPreview} /><button className="record-home__clock-expand" aria-label={translate("查看钟盘")} onClick={() => setDialOpen(true)}><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 3H3v4m10-4h4v4M3 13v4h4m10-4v4h-4" /></svg></button></div>
         <section aria-label={translate("进行中的记录")}>

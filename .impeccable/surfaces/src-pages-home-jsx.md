@@ -24,3 +24,5 @@ FORM: Monthly film programme, candidate 4, seed:68468b3c4253db29. User chose the
 FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance
 
 LATEST USER OVERRIDE: Restore the original Renaissance dial and italic serif date from screenshots, plus the original circular glowing annual sky with central year. Use the original three palettes as additional options alongside current themes. Retain floating covers, language switching, factual copy, annual poster behavior and keyboard-operable records. This overrides earlier stripped clock and fixed blue-field styling.
+
+LATEST HEADER REFINEMENT: Remove the home brand name and top Add button. Date starts the page; central time opens quick add. Reading heading/count use art-serif italic, 22px/16px.
