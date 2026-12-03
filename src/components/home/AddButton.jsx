@@ -1,3 +1,4 @@
+import { translate } from '../../lib/i18n.js'
 import { useState } from 'react'
 import { useTraces } from '../../context/TraceContext'
 import AddTraceFlow from './AddTraceFlow'
@@ -38,7 +39,7 @@ export default function AddButton() {
         <button
           className="now-button"
           onClick={handleOpen}
-          aria-label="留下痕迹"
+          aria-label={translate("留下痕迹")}
         >
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
             <line x1="12" y1="5" x2="12" y2="19" />

@@ -69,3 +69,5 @@
   font-size: 0.72rem;
   letter-spacing: 0.02em;
 }
+
+.shape-picker__panel{position:fixed;top:auto;bottom:0;margin:0 auto;border:0;border-radius:12px 12px 0 0;color:var(--ink)}.shape-picker__panel::backdrop{background:color-mix(in srgb,var(--ink) 32%,transparent)}.shape-picker__header{display:flex;align-items:center;justify-content:space-between;font-size:14px;margin-bottom:16px}.shape-picker__header button{min-height:40px;font-size:13px}.shape-picker__option{border-radius:5px}

@@ -8,7 +8,9 @@
     "build": "vite build",
     "preview": "vite preview",
     "ios": "vite build && cap sync ios && cap open ios",
-    "test:offline": "npm run build && playwright test"
+    "test:offline": "npm run build && playwright test",
+    "test:annual:unit": "node --test tests/annual-unit.test.js tests/cover-proxy.test.js",
+    "test:annual": "npm run test:annual:unit && npm run build && playwright test tests/annual-posters.spec.js"
   },
   "dependencies": {
     "@capacitor/core": "^8.5.2",

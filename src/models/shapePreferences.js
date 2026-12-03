@@ -19,13 +19,13 @@ export const SHAPE_PREFERENCE_OPTIONS = [
 
 /** @type {Record<ShapePreference, string>} */
 export const SHAPE_LABELS = {
-  circle: 'Circle',
-  square: 'Square',
-  triangle: 'Triangle',
-  diamond: 'Diamond',
-  star: 'Star',
-  hexagon: 'Hexagon',
-  random: 'Random',
+  circle: '圆形',
+  square: '方形',
+  triangle: '三角形',
+  diamond: '菱形',
+  star: '星形',
+  hexagon: '六边形',
+  random: '随机',
 }
 
 /** @type {ShapePreferenceMap} */

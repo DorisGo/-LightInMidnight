@@ -1,9 +1,10 @@
+import { translate, uiLocale } from '../../lib/i18n.js'
 import { useState } from 'react'
 import TraceForm from '../trace/TraceForm'
 import './AddTraceFlow.css'
 
 function formatNowTime(date) {
-  return date.toLocaleTimeString('en-US', {
+  return date.toLocaleTimeString(uiLocale(), {
     hour: 'numeric',
     minute: '2-digit',
     hour12: true,
@@ -20,7 +21,7 @@ export default function AddTraceFlow({ step, onStepChange, onComplete, onDismiss
           type="button"
           className="add-trace-flow__dismiss"
           onClick={onDismiss}
-          aria-label="返回"
+          aria-label={translate("返回")}
         />
 
         <div className="add-trace-flow__paper-wrap add-trace-flow__paper-wrap--pause">

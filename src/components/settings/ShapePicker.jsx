@@ -1,3 +1,5 @@
+import { translate } from '../../lib/i18n.js'
+import { useEffect, useRef } from 'react'
 import MarkShape from '../MarkShape'
 import { SHAPE_LABELS, SHAPE_PREFERENCE_OPTIONS } from '../../models/shapePreferences'
 import './ShapePicker.css'
@@ -15,17 +17,13 @@ import './ShapePicker.css'
  * }} props
  */
 export default function ShapePicker({ selected, onSelect, onClose }) {
+  const panel = useRef(null)
+  useEffect(() => {const previous = document.activeElement;panel.current?.showModal();return () => previous?.focus?.()}, [])
   return (
     <div className="shape-picker">
-      <button
-        type="button"
-        className="shape-picker__backdrop"
-        onClick={onClose}
-        aria-label="Close shape picker"
-      />
+      <dialog ref={panel} className="shape-picker__panel" aria-label={translate("选择符号")} onCancel={onClose}>
+        <header className="shape-picker__header"><span>{translate("选择符号")}</span><button onClick={onClose}>{translate("关闭")}</button></header>
 
-      <div className="shape-picker__panel" role="dialog" aria-label="Choose shape">
-        <p className="shape-picker__title">Choose a shape</p>
 
         <div className="shape-picker__grid">
           {SHAPE_PREFERENCE_OPTIONS.map((shape) => {
@@ -37,7 +35,7 @@ export default function ShapePicker({ selected, onSelect, onClose }) {
                 type="button"
                 className={`shape-picker__option ${selected === shape ? 'active' : ''}`}
                 onClick={() => onSelect(shape)}
-                aria-label={SHAPE_LABELS[shape]}
+                aria-label={translate(SHAPE_LABELS[shape])}
               >
                 <span className="shape-picker__icon" aria-hidden="true">
                   {shape === 'random' ? (
@@ -46,12 +44,12 @@ export default function ShapePicker({ selected, onSelect, onClose }) {
                     <MarkShape type={previewType} size={24} />
                   )}
                 </span>
-                <span className="shape-picker__label">{SHAPE_LABELS[shape]}</span>
+                <span className="shape-picker__label">{translate(SHAPE_LABELS[shape])}</span>
               </button>
             )
           })}
         </div>
-      </div>
+      </dialog>
     </div>
   )
 }

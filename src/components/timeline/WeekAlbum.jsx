@@ -1,3 +1,4 @@
+import { translate, uiLocale } from '../../lib/i18n.js'
 import CoverImage from '../trace/CoverImage'
 import { useState } from 'react'
 import MarkShape from '../MarkShape'
@@ -11,9 +12,9 @@ import './WeekAlbum.css'
  */
 
 const MILESTONE_LABELS = {
-  began: 'Began',
-  finished: 'Finished',
-  paused: 'Set aside',
+  began: '开始',
+  finished: '已完成',
+  paused: '已搁置',
 }
 
 /**
@@ -44,7 +45,7 @@ function AlbumTile({ entry, onSelect }) {
       )}
       {milestone && (
         <span className={`album-tile__milestone album-tile__milestone--${milestone}`}>
-          {MILESTONE_LABELS[milestone]}
+          {translate(MILESTONE_LABELS[milestone])}
         </span>
       )}
     </button>
@@ -66,8 +67,8 @@ export default function WeekAlbum({ days, onSelect }) {
             <span className="album-day__number">{date.getDate()}</span>
             <span className="album-day__weekday">
               {date.toDateString() === todayKey
-                ? 'Today'
-                : date.toLocaleDateString('en-US', { weekday: 'short' })}
+                ? translate('今天')
+                : date.toLocaleDateString(uiLocale(), { weekday: 'short' })}
             </span>
           </header>
           <div className="album-day__shelf">

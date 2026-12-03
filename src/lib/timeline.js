@@ -1,3 +1,4 @@
+import { translate, uiLocale, getLanguage } from './i18n.js'
 import { SPAN_STATUS_LABELS } from '../models/trace'
 
 /**
@@ -115,7 +116,7 @@ export function getPeriodTitle(mode, referenceDate = new Date()) {
   }
 
   if (mode === 'month' || mode === 'calendar') {
-    return referenceDate.toLocaleDateString('en-US', {
+    return referenceDate.toLocaleDateString(uiLocale(), {
       month: 'long',
       year: 'numeric',
     })
@@ -124,11 +125,13 @@ export function getPeriodTitle(mode, referenceDate = new Date()) {
   const weekStart = startOfWeek(referenceDate)
   const weekEnd = endOfWeek(referenceDate)
 
+  if (getLanguage() === 'zh') return `${weekStart.toLocaleDateString(uiLocale(), { month: 'long', day: 'numeric' })} – ${weekEnd.toLocaleDateString(uiLocale(), { month: 'long', day: 'numeric' })}`
+
   if (weekStart.getMonth() === weekEnd.getMonth()) {
-    return `${weekStart.toLocaleDateString('en-US', { month: 'long' })} ${weekStart.getDate()} – ${weekEnd.getDate()}, ${weekStart.getFullYear()}`
+    return `${weekStart.toLocaleDateString(uiLocale(), { month: 'long' })} ${weekStart.getDate()} – ${weekEnd.getDate()}, ${weekStart.getFullYear()}`
   }
 
-  return `${weekStart.toLocaleDateString('en-US', { month: 'short', day: 'numeric' })} – ${weekEnd.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })}`
+  return `${weekStart.toLocaleDateString(uiLocale(), { month: 'short', day: 'numeric' })} – ${weekEnd.toLocaleDateString(uiLocale(), { month: 'short', day: 'numeric', year: 'numeric' })}`
 }
 
 /**
@@ -154,7 +157,7 @@ export function groupTraces(traces, mode, referenceDate = new Date()) {
       .sort(([a], [b]) => new Date(b) - new Date(a))
       .map(([key, groupTraces]) => ({
         key,
-        label: new Date(key).toLocaleDateString('en-US', {
+        label: new Date(key).toLocaleDateString(uiLocale(), {
           month: 'long',
           day: 'numeric',
         }),
@@ -176,7 +179,7 @@ export function groupTraces(traces, mode, referenceDate = new Date()) {
 
       return {
         key: day.toDateString(),
-        label,
+        label: day.toLocaleDateString(uiLocale(), { weekday: 'long' }),
         traces: dayTraces,
       }
     })
@@ -186,7 +189,7 @@ export function groupTraces(traces, mode, referenceDate = new Date()) {
 
   return MONTH_LABELS.map((label, monthIndex) => ({
     key: `${referenceDate.getFullYear()}-${monthIndex}`,
-    label,
+    label: new Date(referenceDate.getFullYear(), monthIndex, 1).toLocaleDateString(uiLocale(), { month: 'long' }),
     traces: inYear.filter((trace) => trace.occurredAt.getMonth() === monthIndex),
   }))
 }
@@ -195,7 +198,7 @@ export function groupTraces(traces, mode, referenceDate = new Date()) {
  * @param {Date} date
  */
 export function formatEncounterDate(date) {
-  return date.toLocaleDateString('en-US', {
+  return date.toLocaleDateString(uiLocale(), {
     month: 'long',
     day: 'numeric',
     year: 'numeric',
@@ -228,11 +231,11 @@ export function formatTraceDates(trace) {
   if (!trace.span) return formatEncounterDate(trace.occurredAt)
 
   const short = (/** @type {Date} */ date) =>
-    date.toLocaleDateString('en-US', { month: 'short', day: 'numeric' })
+    date.toLocaleDateString(uiLocale(), { month: 'short', day: 'numeric' })
   const { status, endedAt } = trace.span
-  const range = endedAt ? `${short(trace.occurredAt)} – ${short(endedAt)}` : `Since ${short(trace.occurredAt)}`
+  const range = endedAt ? `${short(trace.occurredAt)} – ${short(endedAt)}` : translate("开始于 {0}", [short(trace.occurredAt)])
 
-  return `${range} · ${SPAN_STATUS_LABELS[status]}`
+  return `${range} · ${translate(SPAN_STATUS_LABELS[status])}`
 }
 
 /**

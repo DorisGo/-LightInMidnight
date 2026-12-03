@@ -46,3 +46,5 @@
   background: color-mix(in srgb, var(--ink) 6%, transparent);
   border-radius: 4px;
 }
+
+.timeline-item{align-items:center;border-bottom:1px solid var(--line);gap:14px;padding:13px 0}.timeline-item__day{display:flex;flex-direction:column;gap:3px;width:30px;flex-shrink:0;color:var(--muted);font-size:11px;font-variant-numeric:tabular-nums}.timeline-item__title{font-size:14px}.timeline-item__type,.timeline-item__date{font-size:11px;line-height:1.6}.timeline-item__body{min-width:0;overflow-wrap:anywhere}

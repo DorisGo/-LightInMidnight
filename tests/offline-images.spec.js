@@ -11,7 +11,7 @@ async function openOffline(page, context) {
   await page.evaluate(() => navigator.serviceWorker.ready.then(() => true))
   await page.reload()
   await context.setOffline(true)
-  await page.getByRole('button', { name: 'Leave a trace', exact: true }).click()
+  await page.getByRole('button', { name: '新增', exact: true }).click()
 }
 
 async function expectDecoded(locator) {
@@ -25,13 +25,13 @@ test('offline photo-first preview, direct save and persistent replacement', asyn
   const errors = []
   page.on('pageerror', err => errors.push(err.message))
   await openOffline(page, context)
-  await expect(page.getByText('You’re offline.', { exact: false })).toBeVisible()
+  await expect(page.getByText('当前离线', { exact: false })).toBeVisible()
   const chooser = page.waitForEvent('filechooser')
-  await page.getByText('Add your own image', { exact: true }).click()
+  await page.getByText('上传图片', { exact: true }).click()
   await (await chooser).setFiles(image)
   // Preview must work before selecting a catalog result or confirming the title.
   await expectDecoded(page.locator('.image-upload__preview'))
-  await page.getByPlaceholder('A book, a film, a song, a walk…').fill('Offline photo')
+  await page.getByPlaceholder('搜索书名、电影、音乐，或直接输入').fill('Offline photo')
   await page.locator('.quick-add__save').click()
   await expect.poll(async () => (await stored(page)).length).toBe(1)
   const [trace] = await stored(page)
@@ -56,8 +56,8 @@ test('offline photo-first preview, direct save and persistent replacement', asyn
   await page.goto(`/trace/${trace.id}/edit`)
   await expectDecoded(page.locator('.trace-form__cover'))
   await page.locator('input[type=file]').setInputFiles({ ...image, name: 'replacement.png' })
-  await expect(page.getByText('Image saved on this device. Works offline.', { exact: true })).toBeVisible()
-  await page.getByRole('button', { name: 'Save', exact: true }).click()
+  await expect(page.getByText('图片已保存在本机，可离线查看。', { exact: true })).toBeVisible()
+  await page.getByRole('button', { name: '保存', exact: true }).click()
   await expect.poll(async () => (await stored(page))[0].cover).not.toBe(trace.cover)
   await expect(page).not.toHaveURL(/\/edit$/)
   await page.goto(`/trace/${trace.id}/edit`)
@@ -69,7 +69,7 @@ test('offline storage failure preserves the previous image and allows retry', as
   await openOffline(page, context)
   await page.locator('input[type=file]').setInputFiles(image)
   await expectDecoded(page.locator('.image-upload__preview'))
-  await page.getByText('Image saved on this device. Works offline.', { exact: true }).waitFor()
+  await page.getByText('图片已保存在本机，可离线查看。', { exact: true }).waitFor()
   const previous = await page.evaluate(async () => {
     const db = await new Promise(resolve => {
       const request = indexedDB.open('light-in-midnight-images', 1)
@@ -87,16 +87,16 @@ test('offline storage failure preserves the previous image and allows retry', as
     IDBObjectStore.prototype.put = () => { throw new DOMException('Storage full', 'QuotaExceededError') }
   })
   await page.locator('input[type=file]').setInputFiles(image)
-  await expect(page.getByRole('alert')).toContainText('Could not save the image')
+  await expect(page.getByRole('alert')).toContainText('图片保存失败')
   await expectDecoded(page.locator('.image-upload__preview'))
   await expect(page.locator('input[type=file]')).toBeEnabled()
-  await page.getByPlaceholder('A book, a film, a song, a walk…').fill('Keep the original')
+  await page.getByPlaceholder('搜索书名、电影、音乐，或直接输入').fill('Keep the original')
   await page.locator('.quick-add__save').click()
   await expect.poll(async () => (await stored(page))[0]?.cover).toBe(previous)
   await page.evaluate(() => { IDBObjectStore.prototype.put = window.originalImagePut })
   const [trace] = await stored(page)
   await page.goto(`/trace/${trace.id}/edit`)
   await page.locator('input[type=file]').setInputFiles(image)
-  await expect(page.getByText('Image saved on this device. Works offline.', { exact: true })).toBeVisible()
+  await expect(page.getByText('图片已保存在本机，可离线查看。', { exact: true })).toBeVisible()
   await expect(page.getByRole('alert')).toHaveCount(0)
 })

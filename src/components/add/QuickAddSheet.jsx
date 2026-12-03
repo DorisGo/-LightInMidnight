@@ -1,3 +1,4 @@
+import { translate, uiLocale } from '../../lib/i18n.js'
 import { useOnlineStatus } from '../../lib/useOnlineStatus'
 import ImageUpload from '../trace/ImageUpload'
 import CoverImage from '../trace/CoverImage'
@@ -25,9 +26,9 @@ import './QuickAddSheet.css'
 const WORD_CATEGORIES = /** @type {TraceCategory[]} */ (['place', 'other', 'book', 'movie', 'music'])
 
 const STATUS_LABELS = {
-  ongoing: 'Still with it',
-  finished: 'Finished today',
-  paused: 'Set aside today',
+  ongoing: '进行中',
+  finished: '今天完成',
+  paused: '今天搁置',
 }
 
 /**
@@ -38,11 +39,11 @@ function dateLabel(key, lasting) {
   const today = toDateInputValue(new Date())
   const yesterday = toDateInputValue(new Date(Date.now() - 86400000))
   const day = key === today
-    ? 'today'
+    ? translate("今天")
     : key === yesterday
-      ? 'yesterday'
-      : fromDateInputValue(key).toLocaleDateString('en-US', { month: 'short', day: 'numeric' })
-  if (lasting) return `Began ${day}`
+      ? translate("昨天")
+      : fromDateInputValue(key).toLocaleDateString(uiLocale(), { month: 'short', day: 'numeric' })
+  if (lasting) return translate("{0}开始", [day])
   return day[0].toUpperCase() + day.slice(1)
 }
 
@@ -70,8 +71,8 @@ function Chip({ label, open, onClick }) {
       onClick={onClick}
       aria-expanded={open}
     >
-      {label}
-      <span className="quick-add__chip-caret" aria-hidden="true">⌄</span>
+      {translate(label)}
+      <svg className="quick-add__chip-caret" viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4" /></svg>
     </button>
   )
 }
@@ -89,6 +90,7 @@ function Chip({ label, open, onClick }) {
 export default function QuickAddSheet({ ongoing = [], sessionKeys = new Set(), onSession, onSave, onClose }) {
   const online = useOnlineStatus()
   const today = toDateInputValue(new Date())
+  const sheetRef = useRef(null)
   const inputRef = useRef(/** @type {HTMLInputElement|null} */ (null))
   const visualRef = useRef(/** @type {HTMLElement|null} */ (null))
   const saveRef = useRef(/** @type {HTMLButtonElement|null} */ (null))
@@ -115,6 +117,7 @@ export default function QuickAddSheet({ ongoing = [], sessionKeys = new Set(), o
   const title = picked?.title ?? query.trim()
 
   useEffect(() => {
+    sheetRef.current?.showModal()
     inputRef.current?.focus()
   }, [])
 
@@ -205,10 +208,10 @@ export default function QuickAddSheet({ ongoing = [], sessionKeys = new Set(), o
   }
 
   const handleKey = (/** @type {import('react').KeyboardEvent} */ e) => {
-    if (e.key === 'Escape') dismiss()
+    if (e.key === 'Escape') { e.preventDefault(); dismiss(); return }
     // Enter while an IME is composing (pinyin, kana) only confirms the characters.
     if (e.nativeEvent.isComposing || e.keyCode === 229) return
-    if (e.key !== 'Enter' || e.target instanceof HTMLTextAreaElement) return
+    if (e.key !== 'Enter' || e.target !== inputRef.current) return
     e.preventDefault()
     if (chosen) save()
     else if (results[0] && matchesQuery(results[0], query)) pick(results[0])
@@ -219,20 +222,21 @@ export default function QuickAddSheet({ ongoing = [], sessionKeys = new Set(), o
 
   return (
     <div className={`quick-add ${closing ? 'quick-add--closing' : ''}`} onKeyDown={handleKey}>
-      <button type="button" className="quick-add__backdrop" onClick={dismiss} aria-label="Close" />
 
-      <div className="quick-add__sheet" role="dialog" aria-label="Leave a trace">
+
+      <dialog ref={sheetRef} className="quick-add__sheet" aria-label={translate("新增记录")} onCancel={e => {e.preventDefault();dismiss()}}>
+        <div className="quick-add__topbar"><button type="button" onClick={dismiss}>{translate("取消")}</button></div>
         <span className="quick-add__handle" aria-hidden="true" />
 
         {!chosen ? (
           <label className="quick-add__ask">
-            <span className="quick-add__prompt">What did you meet?</span>
+            <span className="quick-add__prompt">{translate("新增记录")}</span>
             <input
               ref={inputRef}
               className="quick-add__input"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder="A book, a film, a song, a walk…"
+              placeholder={translate("搜索书名、电影、音乐，或直接输入")}
               autoComplete="off"
               enterKeyHint="go"
             />
@@ -251,19 +255,17 @@ export default function QuickAddSheet({ ongoing = [], sessionKeys = new Set(), o
             <div className="quick-add__chosen-text">
               <p className="quick-add__chosen-title">{title}</p>
               {picked?.subtitle && <p className="quick-add__chosen-subtitle">{picked.subtitle}</p>}
-              <button type="button" className="quick-add__change" onClick={reset}>
-                Not this one
-              </button>
+              <button type="button" className="quick-add__change" onClick={reset}>{translate("重新选择")}</button>
             </div>
           </div>
         )}
 
-        {!online && <p className="quick-add__hint" role="status">You’re offline. Add a photo from this device and save without searching.</p>}
+        {!online && <p className="quick-add__hint" role="status">{translate("当前离线，可上传本机图片并保存记录。")}</p>}
         <ImageUpload cover={localCover} onChange={setLocalCover} onBusy={setImageBusy} />
 
         {!chosen && !query.trim() && ongoing.length > 0 && (
           <section className="quick-add__ongoing">
-            <p className="quick-add__section-label">Still with you — tap if you were today</p>
+            <p className="quick-add__section-label">{translate("进行中 · 点击记录今天")}</p>
             <div className="quick-add__ongoing-row">
               {ongoing.map((trace) => {
                 const marked = sessionKeys.has(trace.id)
@@ -276,7 +278,7 @@ export default function QuickAddSheet({ ongoing = [], sessionKeys = new Set(), o
                     aria-pressed={marked}
                   >
                     <TraceThumb trace={trace} width={44} />
-                    <span>{marked ? 'Today ✓' : trace.memory}</span>
+                    <span>{marked ? translate("今日已记录") : trace.memory}</span>
                   </button>
                 )
               })}
@@ -290,42 +292,38 @@ export default function QuickAddSheet({ ongoing = [], sessionKeys = new Set(), o
               <button key={item.id} type="button" className="quick-add__result" onClick={() => pick(item)}>
                 <CoverImage src={item.cover} alt="" loading="lazy" />
                 <span className="quick-add__result-text">
-                  <span className="quick-add__result-title">{item.title}</span>
+                  <span className="quick-add__result-title">{translate(item.title)}</span>
                   {item.subtitle && <span className="quick-add__result-subtitle">{item.subtitle}</span>}
                 </span>
-                <span className="quick-add__result-kind">{CATEGORY_LABELS[item.category]}</span>
+                <span className="quick-add__result-kind">{translate(CATEGORY_LABELS[item.category])}</span>
               </button>
             ))}
-            {searchError && <p className="quick-add__hint">Could not reach the catalog. You can add your own image and save your words.</p>}
-            {searching && results.length === 0 && <p className="quick-add__hint">Looking…</p>}
+            {searchError && <p className="quick-add__hint">{translate("目录暂时无法连接，可手动保存或上传图片。")}</p>}
+            {searching && results.length === 0 && <p className="quick-add__hint">{translate("搜索中…")}</p>}
             <button type="button" className="quick-add__as-words" onClick={keepAsWords}>
               <span className="quick-add__as-words-quote">“{query.trim()}”</span>
-              <span>just as it is</span>
+              <span>{translate("手动记录")}</span>
             </button>
           </div>
         )}
 
         {!chosen && localCover && (
-          <button type="button" className="quick-add__save" disabled={!query.trim() || imageBusy} onClick={save}>
-            Leave a trace
-          </button>
+          <button type="button" className="quick-add__save" disabled={!query.trim() || imageBusy} onClick={save}>{translate("保存记录")}</button>
         )}
 
         {chosen && (
           <>
             <div className="quick-add__chips">
               {asWords && (
-                <Chip label={CATEGORY_LABELS[category]} open={openChip === 'category'} onClick={() => toggleChip('category')} />
+                <Chip label={translate(CATEGORY_LABELS[category])} open={openChip === 'category'} onClick={() => toggleChip('category')} />
               )}
               <Chip label={dateLabel(dateKey, lasting)} open={openChip === 'date'} onClick={() => toggleChip('date')} />
-              <Chip label={lasting ? 'A while' : 'A single day'} open={openChip === 'duration'} onClick={() => toggleChip('duration')} />
+              <Chip label={lasting ? translate("持续一段时间") : translate("单日")} open={openChip === 'duration'} onClick={() => toggleChip('duration')} />
               {lasting && (
-                <Chip label={STATUS_LABELS[status]} open={openChip === 'status'} onClick={() => toggleChip('status')} />
+                <Chip label={translate(STATUS_LABELS[status])} open={openChip === 'status'} onClick={() => toggleChip('status')} />
               )}
               {!noteOpen && (
-                <button type="button" className="quick-add__chip quick-add__chip--ghost" onClick={() => setNoteOpen(true)}>
-                  + a line
-                </button>
+                <button type="button" className="quick-add__chip quick-add__chip--ghost" onClick={() => setNoteOpen(true)}>{translate("+ 备注")}</button>
               )}
             </div>
 
@@ -338,14 +336,14 @@ export default function QuickAddSheet({ ongoing = [], sessionKeys = new Set(), o
                     className={`quick-add__option ${category === value ? 'active' : ''}`}
                     onClick={() => { applyCategory(value); setOpenChip(null) }}
                   >
-                    {CATEGORY_LABELS[value]}
+                    {translate(CATEGORY_LABELS[value])}
                   </button>
                 ))}
                 {openChip === 'date' && (
                   <>
                     {[
-                      [today, 'Today'],
-                      [toDateInputValue(new Date(Date.now() - 86400000)), 'Yesterday'],
+                      [today, translate("今天")],
+                      [toDateInputValue(new Date(Date.now() - 86400000)), translate("昨天")],
                     ].map(([value, label]) => (
                       <button
                         key={value}
@@ -353,12 +351,10 @@ export default function QuickAddSheet({ ongoing = [], sessionKeys = new Set(), o
                         className={`quick-add__option ${dateKey === value ? 'active' : ''}`}
                         onClick={() => { setDateKey(value); setOpenChip(null) }}
                       >
-                        {label}
+                        {translate(label)}
                       </button>
                     ))}
-                    <label className="quick-add__option quick-add__option--date">
-                      Another day…
-                      <input
+                    <label className="quick-add__option quick-add__option--date">{translate("选择日期")}<input
                         type="date"
                         max={today}
                         value={dateKey}
@@ -368,14 +364,14 @@ export default function QuickAddSheet({ ongoing = [], sessionKeys = new Set(), o
                     </label>
                   </>
                 )}
-                {openChip === 'duration' && [[false, 'A single day'], [true, 'A while']].map(([value, label]) => (
+                {openChip === 'duration' && [[false, translate("单日")], [true, translate("持续一段时间")]].map(([value, label]) => (
                   <button
-                    key={label}
+                    key={translate(label)}
                     type="button"
                     className={`quick-add__option ${lasting === value ? 'active' : ''}`}
                     onClick={() => { setLasting(value); setOpenChip(null) }}
                   >
-                    {label}
+                    {translate(label)}
                   </button>
                 ))}
                 {openChip === 'status' && /** @type {SpanStatus[]} */ (['ongoing', 'finished', 'paused']).map((value) => (
@@ -385,7 +381,7 @@ export default function QuickAddSheet({ ongoing = [], sessionKeys = new Set(), o
                     className={`quick-add__option ${status === value ? 'active' : ''}`}
                     onClick={() => { setStatus(value); setOpenChip(null) }}
                   >
-                    {STATUS_LABELS[value]}
+                    {translate(STATUS_LABELS[value])}
                   </button>
                 ))}
               </div>
@@ -396,18 +392,16 @@ export default function QuickAddSheet({ ongoing = [], sessionKeys = new Set(), o
                 className="quick-add__note"
                 value={note}
                 onChange={(e) => setNote(e.target.value)}
-                placeholder="Anything you want to keep with it…"
+                placeholder={translate("备注（可选）")}
                 rows={2}
                 autoFocus
               />
             )}
 
-            <button type="button" className="quick-add__save" onClick={save} disabled={imageBusy} ref={saveRef}>
-              Leave a trace
-            </button>
+            <button type="button" className="quick-add__save" onClick={save} disabled={imageBusy} ref={saveRef}>{translate("保存记录")}</button>
           </>
         )}
-      </div>
+      </dialog>
     </div>
   )
 }

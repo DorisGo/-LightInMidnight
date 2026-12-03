@@ -3,14 +3,14 @@
   gap: 4px;
   margin: 16px 24px 24px;
   padding: 4px;
-  border-radius: 999px;
+  border-radius: 5px;
   background: color-mix(in srgb, var(--ink) 6%, transparent);
 }
 
 .timeline-switcher__option {
   flex: 1;
-  padding: 8px 12px;
-  border-radius: 999px;
+  padding: 10px 8px;
+  border-radius: 5px;
   font-size: 0.85rem;
   color: var(--primary-light);
   transition: background 0.15s ease, color 0.15s ease;

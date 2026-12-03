@@ -1,3 +1,4 @@
+import { translate, getLanguage, uiLocale } from '../../lib/i18n.js'
 import { useMemo, useState } from 'react'
 import TraceThumb from '../trace/TraceThumb'
 import { buildMonthCalendar, MAX_LANES } from '../../lib/calendar'
@@ -88,8 +89,8 @@ export default function CalendarMonth({ traces, referenceDate, selectedKey, onSe
   return (
     <div className="calendar-month">
       <div className="calendar-month__weekdays" aria-hidden="true">
-        {WEEKDAYS.map((label, i) => (
-          <span key={i}>{label}</span>
+        {(getLanguage() === 'zh' ? ['一','二','三','四','五','六','日'] : WEEKDAYS).map((label, i) => (
+          <span key={i}>{translate(label)}</span>
         ))}
       </div>
 
@@ -107,7 +108,7 @@ export default function CalendarMonth({ traces, referenceDate, selectedKey, onSe
               ].filter(Boolean).join(' ')}
               style={{ gridColumn: col + 1 }}
               onClick={() => handleDay(day.date)}
-              aria-label={day.date.toDateString()}
+              aria-label={day.date.toLocaleDateString(uiLocale(), { dateStyle: 'full' })}
             >
               <span className="calendar-day__number">{day.date.getDate()}</span>
             </button>

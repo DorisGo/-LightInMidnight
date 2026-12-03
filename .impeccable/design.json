@@ -1,0 +1,567 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-03T07:05:39.438180+00:00",
+  "title": "Design System: Light In Midnight",
+  "extensions": {
+    "colorMeta": {
+      "bg": {
+        "role": "neutral",
+        "displayName": "Bg",
+        "tonalRamp": [
+          "oklch(15% 0.0012 134.8)",
+          "oklch(27% 0.0022 134.8)",
+          "oklch(39% 0.0032 134.8)",
+          "oklch(51% 0.0042 134.8)",
+          "oklch(63% 0.0038 134.8)",
+          "oklch(75% 0.0029 134.8)",
+          "oklch(87% 0.0019 134.8)",
+          "oklch(95% 0.0012 134.8)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "tonalRamp": [
+          "oklch(15% 0.0012 134.8)",
+          "oklch(27% 0.0022 134.8)",
+          "oklch(39% 0.0032 134.8)",
+          "oklch(51% 0.0041 134.8)",
+          "oklch(63% 0.0038 134.8)",
+          "oklch(75% 0.0028 134.8)",
+          "oklch(87% 0.0019 134.8)",
+          "oklch(95% 0.0012 134.8)"
+        ]
+      },
+      "ink": {
+        "role": "primary",
+        "displayName": "Ink",
+        "tonalRamp": [
+          "oklch(15% 0.0094 207.4)",
+          "oklch(27% 0.0170 207.4)",
+          "oklch(39% 0.0245 207.4)",
+          "oklch(51% 0.0321 207.4)",
+          "oklch(63% 0.0296 207.4)",
+          "oklch(75% 0.0220 207.4)",
+          "oklch(87% 0.0145 207.4)",
+          "oklch(95% 0.0094 207.4)"
+        ]
+      },
+      "accent": {
+        "role": "primary",
+        "displayName": "Accent",
+        "tonalRamp": [
+          "oklch(15% 0.0109 189.3)",
+          "oklch(27% 0.0196 189.3)",
+          "oklch(39% 0.0284 189.3)",
+          "oklch(51% 0.0371 189.3)",
+          "oklch(63% 0.0342 189.3)",
+          "oklch(75% 0.0255 189.3)",
+          "oklch(87% 0.0167 189.3)",
+          "oklch(95% 0.0109 189.3)"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Surface",
+        "tonalRamp": [
+          "oklch(15% 0.0033 145.5)",
+          "oklch(27% 0.0059 145.5)",
+          "oklch(39% 0.0085 145.5)",
+          "oklch(51% 0.0111 145.5)",
+          "oklch(63% 0.0102 145.5)",
+          "oklch(75% 0.0076 145.5)",
+          "oklch(87% 0.0050 145.5)",
+          "oklch(95% 0.0033 145.5)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted",
+        "tonalRamp": [
+          "oklch(15% 0.0070 175.2)",
+          "oklch(27% 0.0125 175.2)",
+          "oklch(39% 0.0181 175.2)",
+          "oklch(51% 0.0237 175.2)",
+          "oklch(63% 0.0218 175.2)",
+          "oklch(75% 0.0163 175.2)",
+          "oklch(87% 0.0107 175.2)",
+          "oklch(95% 0.0070 175.2)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Line",
+        "tonalRamp": [
+          "oklch(15% 0.0044 148.4)",
+          "oklch(27% 0.0080 148.4)",
+          "oklch(39% 0.0115 148.4)",
+          "oklch(51% 0.0150 148.4)",
+          "oklch(63% 0.0138 148.4)",
+          "oklch(75% 0.0103 148.4)",
+          "oklch(87% 0.0068 148.4)",
+          "oklch(95% 0.0044 148.4)"
+        ]
+      },
+      "on-accent": {
+        "role": "primary",
+        "displayName": "On Accent",
+        "tonalRamp": [
+          "oklch(15% 0.0000 89.9)",
+          "oklch(27% 0.0000 89.9)",
+          "oklch(39% 0.0000 89.9)",
+          "oklch(51% 0.0000 89.9)",
+          "oklch(63% 0.0000 89.9)",
+          "oklch(75% 0.0000 89.9)",
+          "oklch(87% 0.0000 89.9)",
+          "oklch(95% 0.0000 89.9)"
+        ]
+      },
+      "sky": {
+        "role": "neutral",
+        "displayName": "Sky",
+        "tonalRamp": [
+          "oklch(15% 0.0076 199.5)",
+          "oklch(27% 0.0137 199.5)",
+          "oklch(39% 0.0198 199.5)",
+          "oklch(51% 0.0259 199.5)",
+          "oklch(63% 0.0238 199.5)",
+          "oklch(75% 0.0177 199.5)",
+          "oklch(87% 0.0117 199.5)",
+          "oklch(95% 0.0076 199.5)"
+        ]
+      },
+      "sky-deep": {
+        "role": "neutral",
+        "displayName": "Sky Deep",
+        "tonalRamp": [
+          "oklch(15% 0.0065 204.7)",
+          "oklch(27% 0.0118 204.7)",
+          "oklch(39% 0.0170 204.7)",
+          "oklch(51% 0.0222 204.7)",
+          "oklch(63% 0.0205 204.7)",
+          "oklch(75% 0.0153 204.7)",
+          "oklch(87% 0.0100 204.7)",
+          "oklch(95% 0.0065 204.7)"
+        ]
+      },
+      "star": {
+        "role": "neutral",
+        "displayName": "Star",
+        "tonalRamp": [
+          "oklch(15% 0.0044 148.4)",
+          "oklch(27% 0.0079 148.4)",
+          "oklch(39% 0.0113 148.4)",
+          "oklch(51% 0.0148 148.4)",
+          "oklch(63% 0.0137 148.4)",
+          "oklch(75% 0.0102 148.4)",
+          "oklch(87% 0.0067 148.4)",
+          "oklch(95% 0.0044 148.4)"
+        ]
+      },
+      "star-accent": {
+        "role": "neutral",
+        "displayName": "Star Accent",
+        "tonalRamp": [
+          "oklch(15% 0.0096 161.3)",
+          "oklch(27% 0.0174 161.3)",
+          "oklch(39% 0.0251 161.3)",
+          "oklch(51% 0.0328 161.3)",
+          "oklch(63% 0.0302 161.3)",
+          "oklch(75% 0.0225 161.3)",
+          "oklch(87% 0.0148 161.3)",
+          "oklch(95% 0.0096 161.3)"
+        ]
+      },
+      "night-field": {
+        "role": "neutral",
+        "displayName": "Night Field",
+        "tonalRamp": [
+          "#111822",
+          "#233143",
+          "#344965",
+          "#466286",
+          "#6888b0",
+          "#9aafcb",
+          "#cdd7e5",
+          "#eef2f6"
+        ]
+      },
+      "night-horizon": {
+        "role": "neutral",
+        "displayName": "Night Horizon",
+        "tonalRamp": [
+          "#121b21",
+          "#243742",
+          "#375262",
+          "#496d83",
+          "#6b94ad",
+          "#9db8c8",
+          "#cedbe4",
+          "#eff3f6"
+        ]
+      },
+      "night-edge": {
+        "role": "neutral",
+        "displayName": "Night Edge",
+        "tonalRamp": [
+          "#131c20",
+          "#27393f",
+          "#3a555f",
+          "#4d717f",
+          "#7099a8",
+          "#a0bbc5",
+          "#cfdde2",
+          "#eff4f5"
+        ]
+      },
+      "night-bloom": {
+        "role": "neutral",
+        "displayName": "Night Bloom",
+        "tonalRamp": [
+          "#131b20",
+          "#27353f",
+          "#3a505f",
+          "#4d6b7f",
+          "#7092a8",
+          "#a0b6c5",
+          "#cfdbe2",
+          "#eff3f5"
+        ]
+      },
+      "night-label": {
+        "role": "neutral",
+        "displayName": "Night Label",
+        "tonalRamp": [
+          "#171b1c",
+          "#2d3739",
+          "#445255",
+          "#5b6e71",
+          "#809599",
+          "#aab8bb",
+          "#d5dcdd",
+          "#f1f3f4"
+        ]
+      },
+      "night-arc": {
+        "role": "neutral",
+        "displayName": "Night Arc",
+        "tonalRamp": [
+          "#161d1d",
+          "#2c393a",
+          "#425657",
+          "#577275",
+          "#7c9a9d",
+          "#a8bcbd",
+          "#d3ddde",
+          "#f0f4f4"
+        ]
+      },
+      "night-foreground": {
+        "role": "neutral",
+        "displayName": "Night Foreground",
+        "tonalRamp": [
+          "#161d19",
+          "#2c3a32",
+          "#41584b",
+          "#577564",
+          "#7b9d8a",
+          "#a7beb1",
+          "#d3ded8",
+          "#f0f4f2"
+        ]
+      },
+      "night-dust": {
+        "role": "neutral",
+        "displayName": "Night Dust",
+        "tonalRamp": [
+          "#131c20",
+          "#263840",
+          "#395460",
+          "#4c7080",
+          "#7098a9",
+          "#9fbac6",
+          "#cfdde2",
+          "#eff4f5"
+        ]
+      },
+      "night-today": {
+        "role": "neutral",
+        "displayName": "Night Today",
+        "tonalRamp": [
+          "#221d11",
+          "#443a22",
+          "#665733",
+          "#887444",
+          "#b29c66",
+          "#ccbd99",
+          "#e5decc",
+          "#f6f4ee"
+        ]
+      },
+      "night-session": {
+        "role": "neutral",
+        "displayName": "Night Session",
+        "tonalRamp": [
+          "#251e0e",
+          "#493d1d",
+          "#6e5b2b",
+          "#92793a",
+          "#bea25a",
+          "#d4c191",
+          "#e9e0c8",
+          "#f8f5ed"
+        ]
+      },
+      "night-ongoing": {
+        "role": "neutral",
+        "displayName": "Night Ongoing",
+        "tonalRamp": [
+          "#161d1c",
+          "#2b3b38",
+          "#415855",
+          "#577571",
+          "#7b9d98",
+          "#a7bebb",
+          "#d3dedd",
+          "#f0f4f4"
+        ]
+      },
+      "night-star": {
+        "role": "neutral",
+        "displayName": "Night Star",
+        "tonalRamp": [
+          "#201d13",
+          "#413b25",
+          "#615838",
+          "#82764a",
+          "#ab9e6d",
+          "#c7be9e",
+          "#e3dfce",
+          "#f6f4ef"
+        ]
+      },
+      "night-glow": {
+        "role": "neutral",
+        "displayName": "Night Glow",
+        "tonalRamp": [
+          "#102023",
+          "#204046",
+          "#306069",
+          "#41808b",
+          "#62aab6",
+          "#96c6cf",
+          "#cbe3e7",
+          "#eef6f7"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Page headings."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Section and ongoing record titles."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Record text and control labels."
+      },
+      "field": {
+        "displayName": "Field",
+        "purpose": "Recording fields."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Secondary information."
+      },
+      "date": {
+        "displayName": "Date",
+        "purpose": "Aligned date columns."
+      },
+      "navigation": {
+        "displayName": "Navigation",
+        "purpose": "Bottom route labels."
+      },
+      "dial-numeral": {
+        "displayName": "Dial Numeral",
+        "purpose": "Roman hour inscriptions in the user-requested dial."
+      },
+      "dial-quarter": {
+        "displayName": "Dial Quarter",
+        "purpose": "Major Roman inscriptions at the four quarter-day positions (0, 6, 12, 18 hours)."
+      },
+      "dial-time": {
+        "displayName": "Dial Time",
+        "purpose": "Digital time within the Roman dial."
+      },
+      "sky-year": {
+        "displayName": "Sky Year",
+        "purpose": "Year in the night-sky header."
+      }
+    },
+    "shadows": [
+      {
+        "name": "quick-add-sheet",
+        "value": "0 -12px 40px color-mix(in srgb, var(--ink) 14%, transparent)",
+        "purpose": "Elevates the transient quick-add sheet."
+      },
+      {
+        "name": "selected-settings-segment",
+        "value": "0 1px 3px color-mix(in srgb, var(--ink) 10%, transparent)",
+        "purpose": "Selected segment on its tinted track."
+      },
+      {
+        "name": "selected-timeline-segment",
+        "value": "0 1px 3px color-mix(in srgb, var(--ink) 8%, transparent)",
+        "purpose": "Selected timeline period."
+      }
+    ],
+    "motion": [
+      {
+        "name": "preview-entrance",
+        "value": "record-panel-in .2s cubic-bezier(.16,1,.3,1)",
+        "purpose": "Preview enters from translateY(12px)."
+      },
+      {
+        "name": "sheet-entrance",
+        "value": "record-panel-in .22s cubic-bezier(.16,1,.3,1)",
+        "purpose": "Quick-add entrance from translateY(12px)."
+      },
+      {
+        "name": "navigation-color",
+        "value": "color .18s",
+        "purpose": "Route state transition."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compact-phone",
+        "value": "350px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Filled or outlined app action.",
+      "html": "<button class=\"ds-button-primary\">新增</button>",
+      "css": ".ds-button-primary{font-family:var(--sans,DM Sans,Noto Sans SC,system-ui,sans-serif);background:var(--accent,#355b58);color:var(--on-accent,#fff);border:none;border-radius:5px;padding:11px 15px;min-height:44px;font-size:14px;cursor:pointer}.ds-button-primary:hover{filter:brightness(.94)}.ds-button-primary:focus-visible{outline:2px solid var(--accent,#355b58);outline-offset:4px}"
+    },
+    {
+      "name": "Annual export button",
+      "kind": "button",
+      "refersTo": "button-export",
+      "description": "Filled or outlined app action.",
+      "html": "<button class=\"ds-button-export\">预览并导出</button>",
+      "css": ".ds-button-export{font-family:var(--sans,DM Sans,Noto Sans SC,system-ui,sans-serif);background:var(--ink,#203c40);color:var(--bg,#f4f6f3);border:none;border-radius:5px;padding:12px 20px;min-height:44px;font-size:14px;cursor:pointer}.ds-button-export:hover{filter:brightness(.94)}.ds-button-export:focus-visible{outline:2px solid var(--accent,#355b58);outline-offset:4px}"
+    },
+    {
+      "name": "Secondary button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Filled or outlined app action.",
+      "html": "<button class=\"ds-button-secondary\">取消</button>",
+      "css": ".ds-button-secondary{font-family:var(--sans,DM Sans,Noto Sans SC,system-ui,sans-serif);background:transparent;color:var(--ink,#203c40);border:1px solid var(--ink,#203c40);border-radius:5px;padding:12px 20px;min-height:44px;font-size:14px;cursor:pointer}.ds-button-secondary:hover{filter:brightness(.94)}.ds-button-secondary:focus-visible{outline:2px solid var(--accent,#355b58);outline-offset:4px}"
+    },
+    {
+      "name": "Recording field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Standard outlined recording input.",
+      "html": "<input class=\"ds-input\" placeholder=\"输入名称\" aria-label=\"名称\">",
+      "css": ".ds-input{font-family:var(--sans,DM Sans,Noto Sans SC,system-ui,sans-serif);background:var(--bg,#f4f6f3);color:var(--ink,#203c40);border:1px solid var(--line,#d5dfd6);border-radius:5px;padding:11px 12px;font-size:16px;min-height:44px}.ds-input::placeholder{color:var(--muted,#5d716b)}.ds-input:focus{outline:2px solid var(--accent,#355b58);outline-offset:2px}"
+    },
+    {
+      "name": "Status chip",
+      "kind": "chip",
+      "refersTo": "chip-status",
+      "description": "Preview status action; pressed version uses accent fill.",
+      "html": "<button class=\"ds-status\" aria-pressed=\"true\">已完成</button>",
+      "css": ".ds-status{font-family:var(--sans,DM Sans,Noto Sans SC,system-ui,sans-serif);min-height:40px;padding:8px 13px;font-size:12px;border:1px solid var(--line,#d5dfd6);border-radius:5px;background:transparent;color:var(--ink,#203c40);cursor:pointer}.ds-status[aria-pressed=true]{background:var(--accent,#355b58);color:var(--on-accent,#fff);border-color:transparent}.ds-status:hover{filter:brightness(.94)}.ds-status:focus-visible{outline:2px solid var(--accent,#355b58);outline-offset:4px}"
+    },
+    {
+      "name": "Ongoing record panel",
+      "kind": "card",
+      "refersTo": "card-reading",
+      "description": "Tinted ongoing-record container.",
+      "html": "<article class=\"ds-reading\"><strong>山茶文具店</strong><p>书籍 · 进行中</p></article>",
+      "css": ".ds-reading{font-family:var(--sans,DM Sans,Noto Sans SC,system-ui,sans-serif);background:var(--surface,#e5ece5);color:var(--ink,#203c40);border-radius:5px;padding:15px}.ds-reading strong{font-size:17px;font-weight:500;line-height:1.5}.ds-reading p{color:var(--muted,#5d716b);font-size:12px;line-height:1.5;margin:4px 0 8px}"
+    },
+    {
+      "name": "Bottom navigation destination",
+      "kind": "nav",
+      "refersTo": "navigation",
+      "description": "Outlined icon and small route label.",
+      "html": "<a class=\"ds-nav\" href=\"#home\" aria-current=\"page\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m3 11 9-8 9 8M6 10v11h12V10\"/></svg><span>首页</span></a>",
+      "css": ".ds-nav{font-family:var(--sans,DM Sans,Noto Sans SC,system-ui,sans-serif);display:inline-flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;min-width:64px;min-height:48px;font-size:10px;color:var(--muted,#5d716b);text-decoration:none;transition:color .18s}.ds-nav[aria-current=page]{color:var(--accent,#355b58)}.ds-nav svg{fill:none;stroke:currentColor;stroke-width:1.4}.ds-nav:hover{filter:brightness(.94)}.ds-nav:focus-visible{outline:2px solid var(--accent,#355b58);outline-offset:4px}"
+    },
+    {
+      "name": "Aligned date row",
+      "kind": "custom",
+      "refersTo": "record-row",
+      "description": "Review list: fixed date column with flexible record title.",
+      "html": "<button class=\"ds-row\"><time datetime=\"2026-12-03\"><span>03</span><span>dec</span></time><span><strong>活着</strong><small>余华 · 书籍 · 已完成</small></span></button>",
+      "css": ".ds-row{font-family:var(--sans,DM Sans,Noto Sans SC,system-ui,sans-serif);display:flex;align-items:center;gap:14px;width:100%;padding:12px 0;border:0;border-bottom:1px solid var(--line,#d5dfd6);text-align:left;background:transparent;color:var(--ink,#203c40);cursor:pointer}.ds-row time{width:30px;flex-shrink:0;display:flex;flex-direction:column;gap:3px;color:var(--muted,#5d716b);font-size:11px;font-variant-numeric:tabular-nums}.ds-row strong{font-size:14px;font-weight:500}.ds-row small{display:block;font-size:11px;line-height:1.6;color:var(--muted,#5d716b);margin-top:5px}.ds-row:hover{filter:brightness(.94)}.ds-row:focus-visible{outline:2px solid var(--accent,#355b58);outline-offset:4px}"
+    },
+    {
+      "name": "Roman record dial",
+      "kind": "custom",
+      "refersTo": "roman-dial",
+      "description": "24-hour Roman face with true recorded-time points; expands separately in the application.",
+      "html": "<svg class=\"ds-roman-dial\" viewBox=\"0 0 360 360\" role=\"group\" aria-label=\"24 小时罗马钟盘，今天及前六天的记录\"><circle class=\"ds-roman-dial__face\" cx=\"180\" cy=\"180\" r=\"169\"></circle><circle class=\"ds-roman-dial__rim\" cx=\"180\" cy=\"180\" r=\"168\"></circle><circle class=\"ds-roman-dial__rim ds-roman-dial__rim--inner\" cx=\"180\" cy=\"180\" r=\"160\"></circle><line x1=\"180\" y1=\"23\" x2=\"180\" y2=\"30\" class=\"ds-roman-dial__tick ds-roman-dial__tick--hour\"></line><line x1=\"190.26829128913246\" y1=\"23.336149051539252\" x2=\"190.07208190144203\" y2=\"26.329725821255067\" class=\"ds-roman-dial__tick \"></line><line x1=\"200.49261217854811\" y1=\"24.34315676431177\" x2=\"200.10103360188796\" y2=\"27.317491348433208\" class=\"ds-roman-dial__tick \"></line><line x1=\"210.62918055653216\" y1=\"26.01671097669282\" x2=\"210.04390959048376\" y2=\"28.95906681790251\" class=\"ds-roman-dial__tick \"></line><line x1=\"220.63459008109575\" y1=\"28.34964527261627\" x2=\"218.8228567653781\" y2=\"35.11112605663976\" class=\"ds-roman-dial__tick ds-roman-dial__tick--hour\"></line><line x1=\"230.46599605259638\" y1=\"31.33196966926843\" x2=\"229.5016776566869\" y2=\"34.17276005775375\" class=\"ds-roman-dial__tick \"></line><line x1=\"240.0812988813191\" y1=\"34.95091339572798\" x2=\"238.93324858422383\" y2=\"37.722551993261845\" class=\"ds-roman-dial__tick \"></line><line x1=\"249.4393243643832\" y1=\"39.190979579367934\" x2=\"248.1124582937262\" y2=\"41.881597803966\" class=\"ds-roman-dial__tick \"></line><line x1=\"258.5\" y1=\"44.03401160584312\" x2=\"255\" y2=\"50.0961894323342\" class=\"ds-roman-dial__tick ds-roman-dial__tick--hour\"></line><line x1=\"267.2245265840776\" y1=\"49.4592708685004\" x2=\"265.5578158850187\" y2=\"51.953679705408035\" class=\"ds-roman-dial__tick \"></line><line x1=\"275.57554435436913\" y1=\"55.44352557427608\" x2=\"273.749260067343\" y2=\"57.82358559514978\" class=\"ds-roman-dial__tick \"></line><line x1=\"283.5172929707108\" y1=\"61.96115022580055\" x2=\"281.53925552541057\" y2=\"64.21666964823748\" class=\"ds-roman-dial__tick \"></line><line x1=\"291.01576464628795\" y1=\"68.98423535371205\" x2=\"286.06601717798213\" y2=\"73.93398282201788\" class=\"ds-roman-dial__tick ds-roman-dial__tick--hour\"></line><line x1=\"298.03884977419943\" y1=\"76.48270702928917\" x2=\"295.7833303517625\" y2=\"78.46074447458938\" class=\"ds-roman-dial__tick \"></line><line x1=\"304.55647442572393\" y1=\"84.42445564563087\" x2=\"302.1764144048502\" y2=\"86.25073993265704\" class=\"ds-roman-dial__tick \"></line><line x1=\"310.5407291314996\" y1=\"92.77547341592246\" x2=\"308.04632029459196\" y2=\"94.44218411498126\" class=\"ds-roman-dial__tick \"></line><line x1=\"315.96598839415685\" y1=\"101.5\" x2=\"309.9038105676658\" y2=\"105\" class=\"ds-roman-dial__tick ds-roman-dial__tick--hour\"></line><line x1=\"320.80902042063207\" y1=\"110.56067563561682\" x2=\"318.118402196034\" y2=\"111.88754170627382\" class=\"ds-roman-dial__tick \"></line><line x1=\"325.049086604272\" y1=\"119.9187011186809\" x2=\"322.27744800673815\" y2=\"121.06675141577617\" class=\"ds-roman-dial__tick \"></line><line x1=\"328.6680303307316\" y1=\"129.53400394740362\" x2=\"325.82723994224625\" y2=\"130.4983223433131\" class=\"ds-roman-dial__tick \"></line><line x1=\"331.65035472738373\" y1=\"139.36540991890425\" x2=\"324.88887394336024\" y2=\"141.1771432346219\" class=\"ds-roman-dial__tick ds-roman-dial__tick--hour\"></line><line x1=\"333.9832890233072\" y1=\"149.37081944346787\" x2=\"331.0409331820975\" y2=\"149.95609040951626\" class=\"ds-roman-dial__tick \"></line><line x1=\"335.65684323568826\" y1=\"159.50738782145189\" x2=\"332.68250865156676\" y2=\"159.89896639811204\" class=\"ds-roman-dial__tick \"></line><line x1=\"336.6638509484608\" y1=\"169.73170871086757\" x2=\"333.67027417874493\" y2=\"169.92791809855797\" class=\"ds-roman-dial__tick \"></line><line x1=\"337\" y1=\"180\" x2=\"330\" y2=\"180\" class=\"ds-roman-dial__tick ds-roman-dial__tick--hour\"></line><line x1=\"336.6638509484608\" y1=\"190.2682912891325\" x2=\"333.67027417874493\" y2=\"190.07208190144206\" class=\"ds-roman-dial__tick \"></line><line x1=\"335.65684323568826\" y1=\"200.4926121785481\" x2=\"332.68250865156676\" y2=\"200.10103360188793\" class=\"ds-roman-dial__tick \"></line><line x1=\"333.9832890233072\" y1=\"210.62918055653213\" x2=\"331.0409331820975\" y2=\"210.04390959048374\" class=\"ds-roman-dial__tick \"></line><line x1=\"331.65035472738373\" y1=\"220.63459008109578\" x2=\"324.88887394336024\" y2=\"218.82285676537813\" class=\"ds-roman-dial__tick ds-roman-dial__tick--hour\"></line><line x1=\"328.6680303307316\" y1=\"230.46599605259635\" x2=\"325.82723994224625\" y2=\"229.50167765668687\" class=\"ds-roman-dial__tick \"></line><line x1=\"325.049086604272\" y1=\"240.0812988813191\" x2=\"322.27744800673815\" y2=\"238.93324858422383\" class=\"ds-roman-dial__tick \"></line><line x1=\"320.80902042063207\" y1=\"249.4393243643832\" x2=\"318.118402196034\" y2=\"248.11245829372618\" class=\"ds-roman-dial__tick \"></line><line x1=\"315.96598839415685\" y1=\"258.5\" x2=\"309.9038105676658\" y2=\"254.99999999999997\" class=\"ds-roman-dial__tick ds-roman-dial__tick--hour\"></line><line x1=\"310.54072913149963\" y1=\"267.2245265840775\" x2=\"308.04632029459196\" y2=\"265.5578158850187\" class=\"ds-roman-dial__tick \"></line><line x1=\"304.5564744257239\" y1=\"275.5755443543692\" x2=\"302.1764144048502\" y2=\"273.749260067343\" class=\"ds-roman-dial__tick \"></line><line x1=\"298.03884977419943\" y1=\"283.51729297071086\" x2=\"295.7833303517625\" y2=\"281.5392555254106\" class=\"ds-roman-dial__tick \"></line><line x1=\"291.01576464628795\" y1=\"291.01576464628795\" x2=\"286.06601717798213\" y2=\"286.06601717798213\" class=\"ds-roman-dial__tick ds-roman-dial__tick--hour\"></line><line x1=\"283.51729297071086\" y1=\"298.03884977419943\" x2=\"281.5392555254106\" y2=\"295.7833303517625\" class=\"ds-roman-dial__tick \"></line><line x1=\"275.5755443543692\" y1=\"304.5564744257239\" x2=\"273.749260067343\" y2=\"302.1764144048502\" class=\"ds-roman-dial__tick \"></line><line x1=\"267.2245265840775\" y1=\"310.54072913149963\" x2=\"265.5578158850187\" y2=\"308.04632029459196\" class=\"ds-roman-dial__tick \"></line><line x1=\"258.5\" y1=\"315.96598839415685\" x2=\"255\" y2=\"309.9038105676658\" class=\"ds-roman-dial__tick ds-roman-dial__tick--hour\"></line><line x1=\"249.4393243643832\" y1=\"320.80902042063207\" x2=\"248.1124582937262\" y2=\"318.118402196034\" class=\"ds-roman-dial__tick \"></line><line x1=\"240.0812988813191\" y1=\"325.049086604272\" x2=\"238.93324858422383\" y2=\"322.27744800673815\" class=\"ds-roman-dial__tick \"></line><line x1=\"230.46599605259638\" y1=\"328.66803033073154\" x2=\"229.5016776566869\" y2=\"325.82723994224625\" class=\"ds-roman-dial__tick \"></line><line x1=\"220.63459008109578\" y1=\"331.65035472738373\" x2=\"218.82285676537813\" y2=\"324.88887394336024\" class=\"ds-roman-dial__tick ds-roman-dial__tick--hour\"></line><line x1=\"210.6291805565322\" y1=\"333.9832890233072\" x2=\"210.0439095904838\" y2=\"331.0409331820975\" class=\"ds-roman-dial__tick \"></line><line x1=\"200.4926121785481\" y1=\"335.65684323568826\" x2=\"200.10103360188793\" y2=\"332.68250865156676\" class=\"ds-roman-dial__tick \"></line><line x1=\"190.26829128913246\" y1=\"336.6638509484608\" x2=\"190.07208190144203\" y2=\"333.67027417874493\" class=\"ds-roman-dial__tick \"></line><line x1=\"180\" y1=\"337\" x2=\"180\" y2=\"330\" class=\"ds-roman-dial__tick ds-roman-dial__tick--hour\"></line><line x1=\"169.73170871086757\" y1=\"336.6638509484608\" x2=\"169.927918098558\" y2=\"333.67027417874493\" class=\"ds-roman-dial__tick \"></line><line x1=\"159.50738782145186\" y1=\"335.65684323568826\" x2=\"159.898966398112\" y2=\"332.68250865156676\" class=\"ds-roman-dial__tick \"></line><line x1=\"149.37081944346784\" y1=\"333.9832890233072\" x2=\"149.95609040951624\" y2=\"331.0409331820975\" class=\"ds-roman-dial__tick \"></line><line x1=\"139.3654099189043\" y1=\"331.65035472738373\" x2=\"141.17714323462195\" y2=\"324.8888739433603\" class=\"ds-roman-dial__tick ds-roman-dial__tick--hour\"></line><line x1=\"129.53400394740362\" y1=\"328.6680303307316\" x2=\"130.4983223433131\" y2=\"325.82723994224625\" class=\"ds-roman-dial__tick \"></line><line x1=\"119.91870111868091\" y1=\"325.049086604272\" x2=\"121.06675141577618\" y2=\"322.27744800673815\" class=\"ds-roman-dial__tick \"></line><line x1=\"110.56067563561682\" y1=\"320.80902042063207\" x2=\"111.88754170627382\" y2=\"318.118402196034\" class=\"ds-roman-dial__tick \"></line><line x1=\"101.49999999999997\" y1=\"315.96598839415685\" x2=\"104.99999999999997\" y2=\"309.9038105676658\" class=\"ds-roman-dial__tick ds-roman-dial__tick--hour\"></line><line x1=\"92.77547341592249\" y1=\"310.54072913149963\" x2=\"94.4421841149813\" y2=\"308.04632029459196\" class=\"ds-roman-dial__tick \"></line><line x1=\"84.42445564563091\" y1=\"304.556474425724\" x2=\"86.25073993265707\" y2=\"302.1764144048502\" class=\"ds-roman-dial__tick \"></line><line x1=\"76.48270702928919\" y1=\"298.03884977419943\" x2=\"78.4607444745894\" y2=\"295.7833303517625\" class=\"ds-roman-dial__tick \"></line><line x1=\"68.98423535371205\" y1=\"291.01576464628795\" x2=\"73.93398282201788\" y2=\"286.06601717798213\" class=\"ds-roman-dial__tick ds-roman-dial__tick--hour\"></line><line x1=\"61.961150225800566\" y1=\"283.51729297071086\" x2=\"64.2166696482375\" y2=\"281.5392555254106\" class=\"ds-roman-dial__tick \"></line><line x1=\"55.443525574276094\" y1=\"275.5755443543692\" x2=\"57.82358559514981\" y2=\"273.749260067343\" class=\"ds-roman-dial__tick \"></line><line x1=\"49.45927086850037\" y1=\"267.2245265840775\" x2=\"51.95367970540801\" y2=\"265.5578158850187\" class=\"ds-roman-dial__tick \"></line><line x1=\"44.03401160584315\" y1=\"258.50000000000006\" x2=\"50.09618943233423\" y2=\"255.00000000000006\" class=\"ds-roman-dial__tick ds-roman-dial__tick--hour\"></line><line x1=\"39.190979579367934\" y1=\"249.4393243643832\" x2=\"41.881597803966\" y2=\"248.1124582937262\" class=\"ds-roman-dial__tick \"></line><line x1=\"34.95091339572801\" y1=\"240.08129888131919\" x2=\"37.722551993261874\" y2=\"238.93324858422392\" class=\"ds-roman-dial__tick \"></line><line x1=\"31.33196966926843\" y1=\"230.46599605259638\" x2=\"34.17276005775375\" y2=\"229.50167765668692\" class=\"ds-roman-dial__tick \"></line><line x1=\"28.34964527261627\" y1=\"220.63459008109572\" x2=\"35.11112605663976\" y2=\"218.82285676537808\" class=\"ds-roman-dial__tick ds-roman-dial__tick--hour\"></line><line x1=\"26.01671097669282\" y1=\"210.6291805565322\" x2=\"28.95906681790251\" y2=\"210.0439095904838\" class=\"ds-roman-dial__tick \"></line><line x1=\"24.34315676431177\" y1=\"200.4926121785481\" x2=\"27.317491348433208\" y2=\"200.10103360188793\" class=\"ds-roman-dial__tick \"></line><line x1=\"23.336149051539252\" y1=\"190.2682912891324\" x2=\"26.329725821255067\" y2=\"190.07208190144198\" class=\"ds-roman-dial__tick \"></line><line x1=\"23\" y1=\"180.00000000000003\" x2=\"30\" y2=\"180.00000000000003\" class=\"ds-roman-dial__tick ds-roman-dial__tick--hour\"></line><line x1=\"23.336149051539223\" y1=\"169.73170871086765\" x2=\"26.32972582125504\" y2=\"169.92791809855805\" class=\"ds-roman-dial__tick \"></line><line x1=\"24.343156764311743\" y1=\"159.50738782145194\" x2=\"27.31749134843318\" y2=\"159.8989663981121\" class=\"ds-roman-dial__tick \"></line><line x1=\"26.01671097669282\" y1=\"149.37081944346784\" x2=\"28.95906681790251\" y2=\"149.95609040951624\" class=\"ds-roman-dial__tick \"></line><line x1=\"28.34964527261627\" y1=\"139.3654099189043\" x2=\"35.11112605663973\" y2=\"141.17714323462195\" class=\"ds-roman-dial__tick ds-roman-dial__tick--hour\"></line><line x1=\"31.331969669268403\" y1=\"129.53400394740365\" x2=\"34.17276005775372\" y2=\"130.49832234331313\" class=\"ds-roman-dial__tick \"></line><line x1=\"34.95091339572801\" y1=\"119.91870111868086\" x2=\"37.722551993261845\" y2=\"121.06675141577614\" class=\"ds-roman-dial__tick \"></line><line x1=\"39.190979579367934\" y1=\"110.56067563561683\" x2=\"41.881597803966\" y2=\"111.88754170627384\" class=\"ds-roman-dial__tick \"></line><line x1=\"44.03401160584315\" y1=\"101.49999999999999\" x2=\"50.0961894323342\" y2=\"104.99999999999999\" class=\"ds-roman-dial__tick ds-roman-dial__tick--hour\"></line><line x1=\"49.45927086850037\" y1=\"92.77547341592249\" x2=\"51.95367970540801\" y2=\"94.4421841149813\" class=\"ds-roman-dial__tick \"></line><line x1=\"55.44352557427608\" y1=\"84.42445564563086\" x2=\"57.82358559514978\" y2=\"86.25073993265701\" class=\"ds-roman-dial__tick \"></line><line x1=\"61.96115022580058\" y1=\"76.48270702928914\" x2=\"64.21666964823751\" y2=\"78.46074447458935\" class=\"ds-roman-dial__tick \"></line><line x1=\"68.98423535371201\" y1=\"68.98423535371205\" x2=\"73.93398282201785\" y2=\"73.93398282201788\" class=\"ds-roman-dial__tick ds-roman-dial__tick--hour\"></line><line x1=\"76.4827070292891\" y1=\"61.96115022580062\" x2=\"78.46074447458932\" y2=\"64.21666964823756\" class=\"ds-roman-dial__tick \"></line><line x1=\"84.42445564563083\" y1=\"55.44352557427611\" x2=\"86.25073993265698\" y2=\"57.82358559514982\" class=\"ds-roman-dial__tick \"></line><line x1=\"92.77547341592246\" y1=\"49.4592708685004\" x2=\"94.44218411498126\" y2=\"51.953679705408035\" class=\"ds-roman-dial__tick \"></line><line x1=\"101.49999999999993\" y1=\"44.034011605843176\" x2=\"104.99999999999993\" y2=\"50.096189432334256\" class=\"ds-roman-dial__tick ds-roman-dial__tick--hour\"></line><line x1=\"110.56067563561679\" y1=\"39.190979579367934\" x2=\"111.8875417062738\" y2=\"41.881597803966\" class=\"ds-roman-dial__tick \"></line><line x1=\"119.91870111868081\" y1=\"34.95091339572801\" x2=\"121.06675141577608\" y2=\"37.722551993261874\" class=\"ds-roman-dial__tick \"></line><line x1=\"129.5340039474036\" y1=\"31.33196966926843\" x2=\"130.49832234331308\" y2=\"34.17276005775375\" class=\"ds-roman-dial__tick \"></line><line x1=\"139.36540991890428\" y1=\"28.34964527261627\" x2=\"141.1771432346219\" y2=\"35.11112605663976\" class=\"ds-roman-dial__tick ds-roman-dial__tick--hour\"></line><line x1=\"149.3708194434678\" y1=\"26.01671097669285\" x2=\"149.95609040951618\" y2=\"28.95906681790254\" class=\"ds-roman-dial__tick \"></line><line x1=\"159.50738782145189\" y1=\"24.34315676431177\" x2=\"159.89896639811204\" y2=\"27.317491348433208\" class=\"ds-roman-dial__tick \"></line><line x1=\"169.7317087108676\" y1=\"23.336149051539252\" x2=\"169.92791809855802\" y2=\"26.329725821255067\" class=\"ds-roman-dial__tick \"></line><text x=\"180\" y=\"45\" transform=\"rotate(0 180 45)\" class=\"ds-roman-dial__roman ds-roman-dial__roman--quarter\">XXIV</text><text x=\"214.9405710888403\" y=\"49.60001345097578\" transform=\"rotate(15 214.9405710888403 49.60001345097578)\" class=\"ds-roman-dial__roman \">I</text><text x=\"247.5\" y=\"63.08657048910078\" transform=\"rotate(30 247.5 63.08657048910078)\" class=\"ds-roman-dial__roman \">II</text><text x=\"275.4594154601839\" y=\"84.5405845398161\" transform=\"rotate(45 275.4594154601839 84.5405845398161)\" class=\"ds-roman-dial__roman \">III</text><text x=\"296.9134295108992\" y=\"112.5\" transform=\"rotate(60 296.9134295108992 112.5)\" class=\"ds-roman-dial__roman \">IV</text><text x=\"310.3999865490242\" y=\"145.0594289111597\" transform=\"rotate(75 310.3999865490242 145.0594289111597)\" class=\"ds-roman-dial__roman \">V</text><text x=\"315\" y=\"180\" transform=\"rotate(90 315 180)\" class=\"ds-roman-dial__roman ds-roman-dial__roman--quarter\">VI</text><text x=\"310.3999865490242\" y=\"214.94057108884033\" transform=\"rotate(285 310.3999865490242 214.94057108884033)\" class=\"ds-roman-dial__roman \">VII</text><text x=\"296.9134295108992\" y=\"247.49999999999997\" transform=\"rotate(300 296.9134295108992 247.49999999999997)\" class=\"ds-roman-dial__roman \">VIII</text><text x=\"275.4594154601839\" y=\"275.4594154601839\" transform=\"rotate(315 275.4594154601839 275.4594154601839)\" class=\"ds-roman-dial__roman \">IX</text><text x=\"247.5\" y=\"296.9134295108992\" transform=\"rotate(330 247.5 296.9134295108992)\" class=\"ds-roman-dial__roman \">X</text><text x=\"214.94057108884033\" y=\"310.3999865490242\" transform=\"rotate(345 214.94057108884033 310.3999865490242)\" class=\"ds-roman-dial__roman \">XI</text><text x=\"180\" y=\"315\" transform=\"rotate(360 180 315)\" class=\"ds-roman-dial__roman ds-roman-dial__roman--quarter\">XII</text><text x=\"145.05942891115973\" y=\"310.3999865490242\" transform=\"rotate(375 145.05942891115973 310.3999865490242)\" class=\"ds-roman-dial__roman \">XIII</text><text x=\"112.49999999999997\" y=\"296.91342951089916\" transform=\"rotate(390 112.49999999999997 296.91342951089916)\" class=\"ds-roman-dial__roman \">XIV</text><text x=\"84.5405845398161\" y=\"275.4594154601839\" transform=\"rotate(405 84.5405845398161 275.4594154601839)\" class=\"ds-roman-dial__roman \">XV</text><text x=\"63.08657048910081\" y=\"247.50000000000006\" transform=\"rotate(420 63.08657048910081 247.50000000000006)\" class=\"ds-roman-dial__roman \">XVI</text><text x=\"49.60001345097578\" y=\"214.94057108884027\" transform=\"rotate(435 49.60001345097578 214.94057108884027)\" class=\"ds-roman-dial__roman \">XVII</text><text x=\"45\" y=\"180.00000000000003\" transform=\"rotate(270 45 180.00000000000003)\" class=\"ds-roman-dial__roman ds-roman-dial__roman--quarter\">XVIII</text><text x=\"49.60001345097575\" y=\"145.05942891115976\" transform=\"rotate(285 49.60001345097575 145.05942891115976)\" class=\"ds-roman-dial__roman \">XIX</text><text x=\"63.086570489100794\" y=\"112.49999999999999\" transform=\"rotate(300 63.086570489100794 112.49999999999999)\" class=\"ds-roman-dial__roman \">XX</text><text x=\"84.54058453981607\" y=\"84.5405845398161\" transform=\"rotate(315 84.54058453981607 84.5405845398161)\" class=\"ds-roman-dial__roman \">XXI</text><text x=\"112.49999999999994\" y=\"63.08657048910082\" transform=\"rotate(330 112.49999999999994 63.08657048910082)\" class=\"ds-roman-dial__roman \">XXII</text><text x=\"145.05942891115973\" y=\"49.60001345097578\" transform=\"rotate(345 145.05942891115973 49.60001345097578)\" class=\"ds-roman-dial__roman \">XXIII</text><circle class=\"ds-roman-dial__chapter\" cx=\"180\" cy=\"180\" r=\"116\"></circle><circle cx=\"180\" cy=\"180\" r=\"73\" class=\"ds-roman-dial__ring ds-roman-dial__ring--today\"></circle><circle cx=\"180\" cy=\"180\" r=\"79\" class=\"ds-roman-dial__ring \"></circle><circle cx=\"180\" cy=\"180\" r=\"85\" class=\"ds-roman-dial__ring \"></circle><circle cx=\"180\" cy=\"180\" r=\"91\" class=\"ds-roman-dial__ring \"></circle><circle cx=\"180\" cy=\"180\" r=\"97\" class=\"ds-roman-dial__ring \"></circle><circle cx=\"180\" cy=\"180\" r=\"103\" class=\"ds-roman-dial__ring \"></circle><circle cx=\"180\" cy=\"180\" r=\"109\" class=\"ds-roman-dial__ring \"></circle><g class=\"ds-roman-dial__hand\" transform=\"translate(180 180) rotate(136.25)\" aria-hidden=\"true\"><path d=\"M-24 0 0-2.4 135-1 146 0 135 1 0 2.4Z\"></path><path class=\"ds-roman-dial__lozenge\" d=\"m116 0 6-3 8 3-8 3Z\"></path></g><circle class=\"ds-roman-dial__pin\" cx=\"180\" cy=\"180\" r=\"5\"></circle><circle class=\"ds-roman-dial__pin-center\" cx=\"180\" cy=\"180\" r=\"1.5\"></circle><text class=\"ds-roman-dial__time\" x=\"180\" y=\"218\">15:05</text><g class=\"ds-roman-dial__record\" role=\"button\" tabindex=\"0\" aria-label=\"海街日记\"><title>海街日记 · 2026/11/29 12:00:00</title><circle cx=\"180\" cy=\"275.6268410069465\" r=\"14\" class=\"ds-roman-dial__hit\"></circle><circle cx=\"180\" cy=\"275.6268410069465\" r=\"2.2\" class=\"ds-roman-dial__dot \"></circle></g><g class=\"ds-roman-dial__record\" role=\"button\" tabindex=\"0\" aria-label=\"华丽的冒险\"><title>华丽的冒险 · 2026/11/29 12:00:00</title><circle cx=\"180\" cy=\"276.640973000238\" r=\"14\" class=\"ds-roman-dial__hit\"></circle><circle cx=\"180\" cy=\"276.640973000238\" r=\"2.2\" class=\"ds-roman-dial__dot \"></circle></g><g class=\"ds-roman-dial__record\" role=\"button\" tabindex=\"0\" aria-label=\"千与千寻\"><title>千与千寻 · 2026/12/1 12:00:00</title><circle cx=\"180\" cy=\"266.33590172588265\" r=\"14\" class=\"ds-roman-dial__hit\"></circle><circle cx=\"180\" cy=\"266.33590172588265\" r=\"2.2\" class=\"ds-roman-dial__dot \"></circle></g><g class=\"ds-roman-dial__record\" role=\"button\" tabindex=\"0\" aria-label=\"OK Computer\"><title>OK Computer · 2026/12/1 12:00:00</title><circle cx=\"180\" cy=\"266.5786153021219\" r=\"14\" class=\"ds-roman-dial__hit\"></circle><circle cx=\"180\" cy=\"266.5786153021219\" r=\"2.2\" class=\"ds-roman-dial__dot \"></circle></g><g class=\"ds-roman-dial__record\" role=\"button\" tabindex=\"0\" aria-label=\"花样年华\"><title>花样年华 · 2026/12/3 12:00:00</title><circle cx=\"180\" cy=\"253.2256955071878\" r=\"14\" class=\"ds-roman-dial__hit\"></circle><circle cx=\"180\" cy=\"253.2256955071878\" r=\"3.1\" class=\"ds-roman-dial__dot ds-roman-dial__dot--today\"></circle></g><g class=\"ds-roman-dial__record\" role=\"button\" tabindex=\"0\" aria-label=\"范特西\"><title>范特西 · 2026/12/3 12:00:00</title><circle cx=\"180\" cy=\"251.70510034000154\" r=\"14\" class=\"ds-roman-dial__hit\"></circle><circle cx=\"180\" cy=\"251.70510034000154\" r=\"3.1\" class=\"ds-roman-dial__dot ds-roman-dial__dot--today\"></circle></g><g class=\"ds-roman-dial__record\" role=\"button\" tabindex=\"0\" aria-label=\"花样年华\"><title>花样年华 · 2026/12/3 12:00:00</title><circle cx=\"180\" cy=\"251.81239219215055\" r=\"14\" class=\"ds-roman-dial__hit\"></circle><circle cx=\"180\" cy=\"251.81239219215055\" r=\"3.1\" class=\"ds-roman-dial__dot ds-roman-dial__dot--today\"></circle></g></svg>",
+      "css": "\n.ds-roman-dial{display:block;width:100%;overflow:visible;color:var(--accent)}\n\n.ds-roman-dial__face{fill:var(--paper)}\n.ds-roman-dial__rim{fill:none;stroke:currentColor;stroke-width:.8;opacity:.7}\n.ds-roman-dial__rim--inner{stroke-width:.45;opacity:.35}\n\n.ds-roman-dial__tick{stroke:currentColor;stroke-width:.6;opacity:.4}\n.ds-roman-dial__tick--hour{stroke-width:1;opacity:.8}\n\n.ds-roman-dial__roman{font-family:'Cinzel','Times New Roman',serif;font-size:11.5px;fill:currentColor;text-anchor:middle;dominant-baseline:central;font-weight:400;letter-spacing:.025em}\n.ds-roman-dial__roman--quarter{font-size:14px;font-weight:500}\n\n.ds-roman-dial__chapter{fill:none;stroke:currentColor;stroke-width:.55;opacity:.45}\n\n.ds-roman-dial__ring{fill:none;stroke:currentColor;stroke-width:.45;stroke-dasharray:.7 3;opacity:.18}\n.ds-roman-dial__ring--today{stroke-dasharray:none;opacity:.35}\n\n.ds-roman-dial__hand{fill:currentColor;pointer-events:none}\n.ds-roman-dial__lozenge{fill:var(--paper);stroke:currentColor;stroke-width:.8}\n.ds-roman-dial__pin{fill:currentColor}\n.ds-roman-dial__pin-center{fill:var(--paper)}\n\n.ds-roman-dial__time{font-family:'Cinzel','Times New Roman',serif;font-size:19px;letter-spacing:.055em;fill:currentColor;text-anchor:middle;font-variant-numeric:tabular-nums}\n\n.ds-roman-dial__record{cursor:pointer}\n.ds-roman-dial__hit{fill:transparent}\n.ds-roman-dial__dot{fill:var(--muted);stroke:var(--paper);stroke-width:1.6;pointer-events:none}\n.ds-roman-dial__dot--today{fill:var(--accent)}\n.ds-roman-dial__record:hover .ds-roman-dial__dot,.ds-roman-dial__record:focus-visible .ds-roman-dial__dot{stroke:var(--accent);stroke-width:2.6}"
+    },
+    {
+      "name": "Annual night sky",
+      "kind": "custom",
+      "refersTo": "night-sky",
+      "description": "Single-day records and lasting arcs on a dark field; synthetic example content.",
+      "html": "<figure class=\"ds-night-sky\" aria-label=\"2026 年度星图\"><header class=\"ds-night-sky__header\"><h2>2026</h2><span>25 条记录</span></header><svg class=\"ds-night-sky__sky\" viewBox=\"0 0 360 360\" role=\"group\" aria-label=\"按月份分布的星点与持续记录弧线\"><defs><filter id=\"sky-soft-_r_0_\" x=\"-200%\" y=\"-200%\" width=\"500%\" height=\"500%\"><feGaussianBlur stdDeviation=\"2\"></feGaussianBlur></filter></defs><g class=\"ds-night-sky__background\" aria-hidden=\"true\"><circle cx=\"19\" cy=\"11\" r=\"0.85\" opacity=\"0.35\"></circle><circle cx=\"156.508\" cy=\"88\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"294.016\" cy=\"224.39999999999998\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"71.524\" cy=\"60.19999999999999\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"209.03200000000004\" cy=\"315.4\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"346.5400000000001\" cy=\"270\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"124.048\" cy=\"284\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"261.55600000000004\" cy=\"357.39999999999986\" r=\"0.45\" opacity=\"0.35\"></circle><circle cx=\"39.06400000000008\" cy=\"130.19999999999982\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"176.57200000000012\" cy=\"322.39999999999964\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"314.08000000000015\" cy=\"214\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"91.58800000000019\" cy=\"165\" r=\"0.85\" opacity=\"0.16\"></circle><circle cx=\"229.096\" cy=\"175.39999999999964\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"6.604000000000042\" cy=\"245.19999999999982\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"144.11200000000008\" cy=\"14.399999999999636\" r=\"0.45\" opacity=\"0.35\"></circle><circle cx=\"281.62000000000035\" cy=\"203\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"59.128000000000156\" cy=\"91\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"196.63599999999997\" cy=\"38.399999999999636\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"334.14400000000023\" cy=\"45.19999999999891\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"111.65200000000004\" cy=\"111.39999999999964\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"249.1600000000003\" cy=\"237\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"26.66800000000012\" cy=\"61.99999999999818\" r=\"0.45\" opacity=\"0.35\"></circle><circle cx=\"164.17600000000039\" cy=\"306.39999999999964\" r=\"0.85\" opacity=\"0.16\"></circle><circle cx=\"301.6840000000002\" cy=\"250.20000000000073\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"79.19200000000001\" cy=\"253.40000000000146\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"216.70000000000027\" cy=\"316\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"354.2080000000001\" cy=\"78\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"131.71600000000035\" cy=\"259.3999999999978\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"269.22400000000016\" cy=\"140.20000000000073\" r=\"0.45\" opacity=\"0.35\"></circle><circle cx=\"46.732000000000426\" cy=\"80.40000000000146\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"184.2400000000007\" cy=\"80\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"321.7480000000005\" cy=\"139\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"99.25600000000031\" cy=\"257.3999999999978\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"236.76400000000012\" cy=\"75.19999999999709\" r=\"0.85\" opacity=\"0.16\"></circle><circle cx=\"14.271999999999935\" cy=\"312.3999999999942\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"151.78000000000065\" cy=\"249\" r=\"0.45\" opacity=\"0.35\"></circle><circle cx=\"289.28800000000047\" cy=\"245\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"66.79600000000028\" cy=\"300.3999999999942\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"204.3040000000001\" cy=\"55.19999999999709\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"341.8120000000008\" cy=\"229.39999999999418\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"119.32000000000062\" cy=\"103\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"256.82800000000043\" cy=\"36\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"34.33600000000024\" cy=\"28.39999999999418\" r=\"0.45\" opacity=\"0.35\"></circle><circle cx=\"171.84400000000005\" cy=\"80.19999999999709\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"309.35200000000077\" cy=\"191.39999999999418\" r=\"0.85\" opacity=\"0.16\"></circle><circle cx=\"86.86000000000058\" cy=\"2\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"224.3680000000004\" cy=\"232\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"1.8760000000002037\" cy=\"161.40000000000873\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"139.38400000000001\" cy=\"150.1999999999971\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"276.89200000000073\" cy=\"198.39999999999418\" r=\"0.45\" opacity=\"0.35\"></circle><circle cx=\"54.400000000000546\" cy=\"306\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"191.90800000000036\" cy=\"113\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"329.41600000000017\" cy=\"339.40000000000873\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"106.92400000000089\" cy=\"265.1999999999971\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"244.4320000000007\" cy=\"250.39999999999418\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"21.94000000000051\" cy=\"295\" r=\"0.85\" opacity=\"0.16\"></circle><circle cx=\"159.44800000000032\" cy=\"39\" r=\"0.45\" opacity=\"0.35\"></circle><circle cx=\"296.95600000000013\" cy=\"202.40000000000873\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"74.46400000000085\" cy=\"65.19999999999709\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"211.97200000000066\" cy=\"347.3999999999942\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"349.4800000000014\" cy=\"329\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"126.9880000000012\" cy=\"10\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"264.496000000001\" cy=\"110.40000000000873\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"42.004000000000815\" cy=\"270.1999999999971\" r=\"0.45\" opacity=\"0.35\"></circle><circle cx=\"179.51200000000063\" cy=\"129.39999999999418\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"317.02000000000044\" cy=\"48\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"94.52800000000025\" cy=\"26\" r=\"0.85\" opacity=\"0.16\"></circle><circle cx=\"232.03600000000006\" cy=\"63.39999999999418\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"9.543999999999869\" cy=\"160.19999999998254\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"147.0520000000015\" cy=\"316.3999999999942\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"284.5600000000013\" cy=\"172\" r=\"0.45\" opacity=\"0.35\"></circle><circle cx=\"62.06800000000112\" cy=\"86.9999999999709\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"199.57600000000093\" cy=\"61.39999999999418\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"337.08400000000074\" cy=\"95.19999999998254\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"114.59200000000055\" cy=\"188.39999999999418\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"252.10000000000036\" cy=\"341\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"29.608000000000175\" cy=\"192.9999999999709\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"167.11599999999999\" cy=\"104.39999999999418\" r=\"0.85\" opacity=\"0.35\"></circle><circle cx=\"304.6240000000016\" cy=\"75.19999999998254\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"82.13200000000143\" cy=\"105.39999999999418\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"219.64000000000124\" cy=\"195\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"357.14800000000105\" cy=\"343.9999999999709\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"134.65600000000086\" cy=\"192.39999999999418\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"272.16400000000067\" cy=\"100.19999999998254\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"49.67200000000048\" cy=\"67.39999999999418\" r=\"0.45\" opacity=\"0.35\"></circle><circle cx=\"187.1800000000003\" cy=\"94\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"324.6880000000001\" cy=\"179.9999999999709\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"102.19600000000173\" cy=\"325.3999999999942\" r=\"0.45\" opacity=\"0.16\"></circle><circle cx=\"239.70400000000154\" cy=\"170.19999999998254\" r=\"0.85\" opacity=\"0.16\"></circle><circle cx=\"17.212000000001353\" cy=\"74.39999999999418\" r=\"0.45\" opacity=\"0.16\"></circle></g><g class=\"ds-night-sky__month-mark\" aria-hidden=\"true\"><line class=\"ds-night-sky__tick\" x1=\"180\" y1=\"34\" x2=\"180\" y2=\"28\"></line><text class=\"ds-night-sky__month\" x=\"222.71380982193716\" y=\"23.732503538018562\">jan</text></g><g class=\"ds-night-sky__month-mark\" aria-hidden=\"true\"><line class=\"ds-night-sky__tick\" x1=\"254.26595780240723\" y1=\"54.29969168020682\" x2=\"257.3179834655199\" y2=\"49.133925584872856\"></line><text class=\"ds-night-sky__month\" x=\"293.31224898236684\" y=\"64.22291146104033\">feb</text></g><g class=\"ds-night-sky__month-mark\" aria-hidden=\"true\"><line class=\"ds-night-sky__tick\" x1=\"304.07329536301904\" y1=\"103.04665453821367\" x2=\"309.17219791218423\" y2=\"99.88418828635943\"></line><text class=\"ds-night-sky__month\" x=\"335.312286351942\" y=\"133.9338116604774\">mar</text></g><g class=\"ds-night-sky__month-mark\" aria-hidden=\"true\"><line class=\"ds-night-sky__tick\" x1=\"325.9662012890641\" y1=\"176.85864977431157\" x2=\"331.96481230094344\" y2=\"176.72955318969423\"></line><text class=\"ds-night-sky__month\" x=\"337.4831478539079\" y=\"217.98760511040638\">apr</text></g><g class=\"ds-night-sky__month-mark\" aria-hidden=\"true\"><line class=\"ds-night-sky__tick\" x1=\"308.4817817801362\" y1=\"249.34285652178932\" x2=\"313.7618550039774\" y2=\"252.1925629541916\"></line><text class=\"ds-night-sky__month\" x=\"297.23033420393784\" y=\"291.80808889536144\">may</text></g><g class=\"ds-night-sky__month-mark\" aria-hidden=\"true\"><line class=\"ds-night-sky__tick\" x1=\"255.34510908831453\" y1=\"305.0564454015465\" x2=\"258.44148343440963\" y2=\"310.19575137695256\"></line><text class=\"ds-night-sky__month\" x=\"225.39736938227304\" y=\"335.50909572487865\">jun</text></g><g class=\"ds-night-sky__month-mark\" aria-hidden=\"true\"><line class=\"ds-night-sky__tick\" x1=\"183.76949227316143\" y1=\"325.9513306825346\" x2=\"183.92440291452422\" y2=\"331.9493305735977\"></line><text class=\"ds-night-sky__month\" x=\"141.33501190703615\" y=\"337.318208405038\">jul</text></g><g class=\"ds-night-sky__month-mark\" aria-hidden=\"true\"><line class=\"ds-night-sky__tick\" x1=\"109.00418476213127\" y1=\"307.5758371272178\" x2=\"106.08654851947914\" y2=\"312.8186797488843\"></line><text class=\"ds-night-sky__month\" x=\"66.68775101763315\" y=\"295.7770885389597\">aug</text></g><g class=\"ds-night-sky__month-mark\" aria-hidden=\"true\"><line class=\"ds-night-sky__tick\" x1=\"53.98124930471292\" y1=\"253.72431398934197\" x2=\"48.802396536413454\" y2=\"256.7540803176711\"></line><text class=\"ds-night-sky__month\" x=\"23.917771132607925\" y=\"223.3859174362723\">sep</text></g><g class=\"ds-night-sky__month-mark\" aria-hidden=\"true\"><line class=\"ds-night-sky__tick\" x1=\"34.01216783640828\" y1=\"181.88490322695128\" x2=\"28.01266788447984\" y2=\"181.96236500340135\"></line><text class=\"ds-night-sky__month\" x=\"23.1940791501016\" y=\"139.30720965065927\">oct</text></g><g class=\"ds-night-sky__month-mark\" aria-hidden=\"true\"><line class=\"ds-night-sky__tick\" x1=\"53.35137220947884\" y1=\"107.36305981955167\" x2=\"48.14663408110124\" y2=\"104.3779800861086\"></line><text class=\"ds-night-sky__month\" x=\"64.71162719035246\" y=\"66.19054918459663\">nov</text></g><g class=\"ds-night-sky__month-mark\" aria-hidden=\"true\"><line class=\"ds-night-sky__tick\" x1=\"105.73404219759269\" y1=\"54.29969168020686\" x2=\"102.68201653448006\" y2=\"49.133925584872884\"></line><text class=\"ds-night-sky__month\" x=\"137.28619017806284\" y=\"23.732503538018562\">dec</text></g><circle class=\"ds-night-sky__today\" cx=\"112.1530308949636\" cy=\"52.985084406357075\" r=\"1.6\"><title>今天</title></circle><line class=\"ds-night-sky__link\" x1=\"264.6808488014024\" y1=\"156.6678835990834\" x2=\"252.7839710823486\" y2=\"161.04237560833272\"></line><line class=\"ds-night-sky__link\" x1=\"264.5015841548366\" y1=\"234.5822405913511\" x2=\"267.6286214466361\" y2=\"242.8884199454932\"></line><line class=\"ds-night-sky__link\" x1=\"177.2702396293146\" y1=\"256.02131373415494\" x2=\"160.77216657117594\" y2=\"233.56378438176446\"></line><line class=\"ds-night-sky__link\" x1=\"98.9807209791328\" y1=\"112.24601364631917\" x2=\"144.2621812020292\" y2=\"122.76395492806688\"></line><line class=\"ds-night-sky__link\" x1=\"144.2621812020292\" y1=\"122.76395492806688\" x2=\"132.7479856048079\" y2=\"104.24823617053181\"></line><line class=\"ds-night-sky__link\" x1=\"117.06301072289912\" y1=\"71.16559239676184\" x2=\"114.24733469784861\" y2=\"66.76603612392285\"></line><line class=\"ds-night-sky__link\" x1=\"114.24733469784861\" y1=\"66.76603612392285\" x2=\"132.2436416562018\" y2=\"90.03749390850533\"></line><line class=\"ds-night-sky__link\" x1=\"132.2436416562018\" y1=\"90.03749390850533\" x2=\"147.2225116520203\" y2=\"119.10094863760787\"></line><line class=\"ds-night-sky__link\" x1=\"147.2225116520203\" y1=\"119.10094863760787\" x2=\"146.3397073847532\" y2=\"116.95687489801395\"></line><g class=\"ds-night-sky__arc ds-night-sky__arc--ongoing\" role=\"button\" tabindex=\"0\" aria-label=\"山茶文具店\"><title>山茶文具店</title><path class=\"ds-night-sky__arc-hit\" d=\"M 180.20 66.00 A 114 114 0 1 1 126.98 79.08\"></path><path class=\"ds-night-sky__arc-line\" d=\"M 180.20 66.00 A 114 114 0 1 1 126.98 79.08\"></path><circle class=\"ds-night-sky__head-glow\" cx=\"126.98146327160573\" cy=\"79.07906677413298\" r=\"5\" filter=\"url(#sky-soft-_r_0_)\"></circle><circle class=\"ds-night-sky__head\" cx=\"126.98146327160573\" cy=\"79.07906677413298\" r=\"2.2\"></circle></g><g class=\"ds-night-sky__arc ds-night-sky__arc--finished\" role=\"button\" tabindex=\"0\" aria-label=\"挪威的森林\"><title>挪威的森林</title><path class=\"ds-night-sky__arc-hit\" d=\"M 264.82 240.18 A 104 104 0 0 1 254.76 252.29\"></path><path class=\"ds-night-sky__arc-line\" d=\"M 264.82 240.18 A 104 104 0 0 1 254.76 252.29\"></path></g><g class=\"ds-night-sky__arc ds-night-sky__arc--finished\" role=\"button\" tabindex=\"0\" aria-label=\"悉达多\"><title>悉达多</title><path class=\"ds-night-sky__arc-hit\" d=\"M 143.89 277.53 A 104 104 0 0 1 134.35 273.44\"></path><path class=\"ds-night-sky__arc-line\" d=\"M 143.89 277.53 A 104 104 0 0 1 134.35 273.44\"></path></g><g class=\"ds-night-sky__arc ds-night-sky__arc--finished\" role=\"button\" tabindex=\"0\" aria-label=\"人类简史\"><title>人类简史</title><path class=\"ds-night-sky__arc-hit\" d=\"M 105.24 252.29 A 104 104 0 0 1 90.32 232.67\"></path><path class=\"ds-night-sky__arc-line\" d=\"M 105.24 252.29 A 104 104 0 0 1 90.32 232.67\"></path></g><g class=\"ds-night-sky__arc ds-night-sky__arc--paused\" role=\"button\" tabindex=\"0\" aria-label=\"我与地坛\"><title>我与地坛</title><path class=\"ds-night-sky__arc-hit\" d=\"M 85.75 136.04 A 104 104 0 0 1 98.74 115.10\"></path><path class=\"ds-night-sky__arc-line\" d=\"M 85.75 136.04 A 104 104 0 0 1 98.74 115.10\"></path></g><g class=\"ds-night-sky__arc ds-night-sky__arc--finished\" role=\"button\" tabindex=\"0\" aria-label=\"局外人\"><title>局外人</title><path class=\"ds-night-sky__arc-hit\" d=\"M 104.86 108.09 A 104 104 0 0 1 125.41 91.48\"></path><path class=\"ds-night-sky__arc-line\" d=\"M 104.86 108.09 A 104 104 0 0 1 125.41 91.48\"></path></g><g class=\"ds-night-sky__arc ds-night-sky__arc--finished\" role=\"button\" tabindex=\"0\" aria-label=\"活着\"><title>活着</title><path class=\"ds-night-sky__arc-hit\" d=\"M 125.54 103.39 A 94 94 0 0 1 136.28 96.78\"></path><path class=\"ds-night-sky__arc-line\" d=\"M 125.54 103.39 A 94 94 0 0 1 136.28 96.78\"></path></g><g class=\"ds-night-sky__arc ds-night-sky__arc--finished\" role=\"button\" tabindex=\"0\" aria-label=\"小王子\"><title>小王子</title><path class=\"ds-night-sky__arc-hit\" d=\"M 131.33 111.54 A 84 84 0 0 1 138.40 107.03\"></path><path class=\"ds-night-sky__arc-line\" d=\"M 131.33 111.54 A 84 84 0 0 1 138.40 107.03\"></path></g><g class=\"ds-night-sky__star\" role=\"button\" tabindex=\"0\" aria-label=\"楚门的世界\"><title>楚门的世界 · 2026/1/29</title><circle class=\"ds-night-sky__star-hit\" cx=\"213.2962465486501\" cy=\"117.58794956392259\" r=\"12\"></circle><circle class=\"ds-night-sky__star-glow\" cx=\"213.2962465486501\" cy=\"117.58794956392259\" r=\"4.46231818005031\" filter=\"url(#sky-soft-_r_0_)\"></circle><circle class=\"ds-night-sky__star-core\" cx=\"213.2962465486501\" cy=\"117.58794956392259\" r=\"1.6064345448181114\"></circle></g><g class=\"ds-night-sky__star\" role=\"button\" tabindex=\"0\" aria-label=\"Blue\"><title>Blue · 2026/2/7</title><circle class=\"ds-night-sky__star-hit\" cx=\"230.08660949954225\" cy=\"113.60929087035895\" r=\"12\"></circle><circle class=\"ds-night-sky__star-glow\" cx=\"230.08660949954225\" cy=\"113.60929087035895\" r=\"5.2705173988990754\" filter=\"url(#sky-soft-_r_0_)\"></circle><circle class=\"ds-night-sky__star-core\" cx=\"230.08660949954225\" cy=\"113.60929087035895\" r=\"1.8973862636036671\"></circle></g><g class=\"ds-night-sky__star\" role=\"button\" tabindex=\"0\" aria-label=\"爱在黎明破晓前\"><title>爱在黎明破晓前 · 2026/3/17</title><circle class=\"ds-night-sky__star-hit\" cx=\"264.6808488014024\" cy=\"156.6678835990834\" r=\"12\"></circle><circle class=\"ds-night-sky__star-glow\" cx=\"264.6808488014024\" cy=\"156.6678835990834\" r=\"5.676702243666329\" filter=\"url(#sky-soft-_r_0_)\"></circle><circle class=\"ds-night-sky__star-core\" cx=\"264.6808488014024\" cy=\"156.6678835990834\" r=\"2.043612807719878\"></circle></g><g class=\"ds-night-sky__star\" role=\"button\" tabindex=\"0\" aria-label=\"寓言\"><title>寓言 · 2026/3/18</title><circle class=\"ds-night-sky__star-hit\" cx=\"252.7839710823486\" cy=\"161.04237560833272\" r=\"12\"></circle><circle class=\"ds-night-sky__star-glow\" cx=\"252.7839710823486\" cy=\"161.04237560833272\" r=\"4.748227770241962\" filter=\"url(#sky-soft-_r_0_)\"></circle><circle class=\"ds-night-sky__star-core\" cx=\"252.7839710823486\" cy=\"161.04237560833272\" r=\"1.7093619972871061\"></circle></g><g class=\"ds-night-sky__star\" role=\"button\" tabindex=\"0\" aria-label=\"完美的日子\"><title>完美的日子 · 2026/4/21</title><circle class=\"ds-night-sky__star-hit\" cx=\"302.3977063441406\" cy=\"221.41415638843253\" r=\"12\"></circle><circle class=\"ds-night-sky__star-glow\" cx=\"302.3977063441406\" cy=\"221.41415638843253\" r=\"6.192366785507735\" filter=\"url(#sky-soft-_r_0_)\"></circle><circle class=\"ds-night-sky__star-core\" cx=\"302.3977063441406\" cy=\"221.41415638843253\" r=\"2.2292520427827847\"></circle></g><g class=\"ds-night-sky__star\" role=\"button\" tabindex=\"0\" aria-label=\"星际穿越\"><title>星际穿越 · 2026/5/5</title><circle class=\"ds-night-sky__star-hit\" cx=\"264.5015841548366\" cy=\"234.5822405913511\" r=\"12\"></circle><circle class=\"ds-night-sky__star-glow\" cx=\"264.5015841548366\" cy=\"234.5822405913511\" r=\"5.327420852083579\" filter=\"url(#sky-soft-_r_0_)\"></circle><circle class=\"ds-night-sky__star-core\" cx=\"264.5015841548366\" cy=\"234.5822405913511\" r=\"1.9178715067500882\"></circle></g><g class=\"ds-night-sky__star\" role=\"button\" tabindex=\"0\" aria-label=\"日常\"><title>日常 · 2026/5/8</title><circle class=\"ds-night-sky__star-hit\" cx=\"267.6286214466361\" cy=\"242.8884199454932\" r=\"12\"></circle><circle class=\"ds-night-sky__star-glow\" cx=\"267.6286214466361\" cy=\"242.8884199454932\" r=\"4.551527105586493\" filter=\"url(#sky-soft-_r_0_)\"></circle><circle class=\"ds-night-sky__star-core\" cx=\"267.6286214466361\" cy=\"242.8884199454932\" r=\"1.6385497580111377\"></circle></g><g class=\"ds-night-sky__star\" role=\"button\" tabindex=\"0\" aria-label=\"Abbey Road\"><title>Abbey Road · 2026/7/4</title><circle class=\"ds-night-sky__star-hit\" cx=\"177.2702396293146\" cy=\"256.02131373415494\" r=\"12\"></circle><circle class=\"ds-night-sky__star-glow\" cx=\"177.2702396293146\" cy=\"256.02131373415494\" r=\"5.478582995170397\" filter=\"url(#sky-soft-_r_0_)\"></circle><circle class=\"ds-night-sky__star-core\" cx=\"177.2702396293146\" cy=\"256.02131373415494\" r=\"1.972289878261343\"></circle></g><g class=\"ds-night-sky__star\" role=\"button\" tabindex=\"0\" aria-label=\"Once\"><title>Once · 2026/7/22</title><circle class=\"ds-night-sky__star-hit\" cx=\"160.77216657117594\" cy=\"233.56378438176446\" r=\"12\"></circle><circle class=\"ds-night-sky__star-glow\" cx=\"160.77216657117594\" cy=\"233.56378438176446\" r=\"5.086545646629889\" filter=\"url(#sky-soft-_r_0_)\"></circle><circle class=\"ds-night-sky__star-core\" cx=\"160.77216657117594\" cy=\"233.56378438176446\" r=\"1.83115643278676\"></circle></g><g class=\"ds-night-sky__star\" role=\"button\" tabindex=\"0\" aria-label=\"东京物语\"><title>东京物语 · 2026/11/11</title><circle class=\"ds-night-sky__star-hit\" cx=\"98.9807209791328\" cy=\"112.24601364631917\" r=\"12\"></circle><circle class=\"ds-night-sky__star-glow\" cx=\"98.9807209791328\" cy=\"112.24601364631917\" r=\"6.222768989164096\" filter=\"url(#sky-soft-_r_0_)\"></circle><circle class=\"ds-night-sky__star-core\" cx=\"98.9807209791328\" cy=\"112.24601364631917\" r=\"2.2401968360990745\"></circle></g><g class=\"ds-night-sky__star\" role=\"button\" tabindex=\"0\" aria-label=\"海街日记\"><title>海街日记 · 2026/11/29</title><circle class=\"ds-night-sky__star-hit\" cx=\"144.2621812020292\" cy=\"122.76395492806688\" r=\"12\"></circle><circle class=\"ds-night-sky__star-glow\" cx=\"144.2621812020292\" cy=\"122.76395492806688\" r=\"5.427336631488831\" filter=\"url(#sky-soft-_r_0_)\"></circle><circle class=\"ds-night-sky__star-core\" cx=\"144.2621812020292\" cy=\"122.76395492806688\" r=\"1.9538411873359793\"></circle></g><g class=\"ds-night-sky__star\" role=\"button\" tabindex=\"0\" aria-label=\"华丽的冒险\"><title>华丽的冒险 · 2026/11/29</title><circle class=\"ds-night-sky__star-hit\" cx=\"132.7479856048079\" cy=\"104.24823617053181\" r=\"12\"></circle><circle class=\"ds-night-sky__star-glow\" cx=\"132.7479856048079\" cy=\"104.24823617053181\" r=\"5.565388212903726\" filter=\"url(#sky-soft-_r_0_)\"></circle><circle class=\"ds-night-sky__star-core\" cx=\"132.7479856048079\" cy=\"104.24823617053181\" r=\"2.0035397566453415\"></circle></g><g class=\"ds-night-sky__star\" role=\"button\" tabindex=\"0\" aria-label=\"千与千寻\"><title>千与千寻 · 2026/12/1</title><circle class=\"ds-night-sky__star-hit\" cx=\"117.06301072289912\" cy=\"71.16559239676184\" r=\"12\"></circle><circle class=\"ds-night-sky__star-glow\" cx=\"117.06301072289912\" cy=\"71.16559239676184\" r=\"5.203011090029732\" filter=\"url(#sky-soft-_r_0_)\"></circle><circle class=\"ds-night-sky__star-core\" cx=\"117.06301072289912\" cy=\"71.16559239676184\" r=\"1.8730839924107034\"></circle></g><g class=\"ds-night-sky__star\" role=\"button\" tabindex=\"0\" aria-label=\"OK Computer\"><title>OK Computer · 2026/12/1</title><circle class=\"ds-night-sky__star-hit\" cx=\"114.24733469784861\" cy=\"66.76603612392285\" r=\"12\"></circle><circle class=\"ds-night-sky__star-glow\" cx=\"114.24733469784861\" cy=\"66.76603612392285\" r=\"4.296906040864276\" filter=\"url(#sky-soft-_r_0_)\"></circle><circle class=\"ds-night-sky__star-core\" cx=\"114.24733469784861\" cy=\"66.76603612392285\" r=\"1.5468861747111393\"></circle></g><g class=\"ds-night-sky__star\" role=\"button\" tabindex=\"0\" aria-label=\"花样年华\"><title>花样年华 · 2026/12/3</title><circle class=\"ds-night-sky__star-hit\" cx=\"132.2436416562018\" cy=\"90.03749390850533\" r=\"12\"></circle><circle class=\"ds-night-sky__star-glow\" cx=\"132.2436416562018\" cy=\"90.03749390850533\" r=\"5.425885372382096\" filter=\"url(#sky-soft-_r_0_)\"></circle><circle class=\"ds-night-sky__star-core\" cx=\"132.2436416562018\" cy=\"90.03749390850533\" r=\"1.9533187340575544\"></circle></g><g class=\"ds-night-sky__star\" role=\"button\" tabindex=\"0\" aria-label=\"范特西\"><title>范特西 · 2026/12/3</title><circle class=\"ds-night-sky__star-hit\" cx=\"147.2225116520203\" cy=\"119.10094863760787\" r=\"12\"></circle><circle class=\"ds-night-sky__star-glow\" cx=\"147.2225116520203\" cy=\"119.10094863760787\" r=\"3.647717131778532\" filter=\"url(#sky-soft-_r_0_)\"></circle><circle class=\"ds-night-sky__star-core\" cx=\"147.2225116520203\" cy=\"119.10094863760787\" r=\"1.3131781674402716\"></circle></g><g class=\"ds-night-sky__star\" role=\"button\" tabindex=\"0\" aria-label=\"花样年华\"><title>花样年华 · 2026/12/3</title><circle class=\"ds-night-sky__star-hit\" cx=\"146.3397073847532\" cy=\"116.95687489801395\" r=\"12\"></circle><circle class=\"ds-night-sky__star-glow\" cx=\"146.3397073847532\" cy=\"116.95687489801395\" r=\"4.682971204417519\" filter=\"url(#sky-soft-_r_0_)\"></circle><circle class=\"ds-night-sky__star-core\" cx=\"146.3397073847532\" cy=\"116.95687489801395\" r=\"1.6858696335903067\"></circle></g></svg><figcaption class=\"ds-night-sky__legend\"><span><i class=\"ds-night-sky__legend-star\"></i>单日记录</span><span><i class=\"ds-night-sky__legend-arc\"></i>持续记录</span></figcaption></figure>",
+      "css": ".ds-night-sky{--starlight:#e5eee9;--sky-label:#b1c3c6;--sky-arc:#98b8bb;position:relative;margin:0 16px 20px;padding:22px 14px 20px;border-radius:10px;background:radial-gradient(ellipse at 20% 8%,#23394888,transparent 65%),linear-gradient(155deg,#0e1825,#152732 70%,#1b3038);color:var(--starlight);overflow:hidden}\n.ds-night-sky__header{display:flex;align-items:baseline;justify-content:space-between;padding:0 8px;margin-bottom:12px}.ds-night-sky__header h2{font-family:'Cinzel','Times New Roman',serif;font-size:23px;letter-spacing:.03em;font-weight:400}.ds-night-sky__header>span{font-size:11px;color:var(--sky-label)}\n.ds-night-sky__sky{display:block;width:100%;height:auto;overflow:visible}.ds-night-sky__background{fill:#d9e7ed;pointer-events:none}.ds-night-sky__month-mark{pointer-events:none}.ds-night-sky__tick{stroke:var(--sky-label);stroke-opacity:.38;stroke-width:.6}.ds-night-sky__month{fill:var(--sky-label);font:10px var(--sans);text-anchor:middle;dominant-baseline:central;letter-spacing:.02em}.ds-night-sky__today{fill:#decda3}\n.ds-night-sky__link{stroke:var(--sky-arc);stroke-opacity:.2;stroke-width:.65;pointer-events:none}\n.ds-night-sky__arc,.ds-night-sky__star{cursor:pointer}.ds-night-sky__arc-hit{fill:none;stroke:transparent;stroke-width:15}.ds-night-sky__arc-line{fill:none;stroke:var(--sky-arc);stroke-opacity:.75;stroke-width:1.05;stroke-linecap:round;pointer-events:none;transition:stroke-width .16s,stroke-opacity .16s}.ds-night-sky__arc--paused .ds-night-sky__arc-line{stroke-opacity:.5;stroke-dasharray:2 4}.ds-night-sky__arc--ongoing .ds-night-sky__arc-line{stroke:#c3d8d5;stroke-opacity:.9}.ds-night-sky__arc:hover .ds-night-sky__arc-line,.ds-night-sky__arc:focus-visible .ds-night-sky__arc-line{stroke-width:2;stroke-opacity:1}\n.ds-night-sky__session,.ds-night-sky__head{fill:#f1e4c3;pointer-events:none}.ds-night-sky__head-glow{fill:#f1e4c3;opacity:.45;pointer-events:none}\n.ds-night-sky__star-hit{fill:transparent}.ds-night-sky__star-core{fill:#f4f1e6;pointer-events:none}.ds-night-sky__star-glow{fill:#cfebf0;opacity:.4;pointer-events:none;transition:opacity .16s}.ds-night-sky__star:hover .ds-night-sky__star-glow,.ds-night-sky__star:focus-visible .ds-night-sky__star-glow{opacity:.9}\n.ds-night-sky__legend{display:flex;justify-content:center;gap:24px;margin-top:18px;font-size:11px;color:var(--sky-label)}.ds-night-sky__legend span{display:inline-flex;align-items:center;gap:7px}.ds-night-sky__legend-star{width:3px;height:3px;border-radius:50%;background:#f4f1e6}.ds-night-sky__legend-arc{width:17px;height:7px;border-top:1px solid var(--sky-arc);border-radius:50%}.ds-night-sky__empty{position:absolute;left:0;right:0;top:50%;text-align:center;font-size:13px;color:var(--sky-label)}\n[data-mode='paper'][data-sky='atlas'] .ds-night-sky{--starlight:var(--ink);--sky-label:var(--muted);--sky-arc:var(--accent);background:var(--surface)}\n[data-mode='paper'][data-sky='atlas'] .ds-night-sky__background{fill:var(--ink);opacity:.4}\n[data-mode='paper'][data-sky='atlas'] .ds-night-sky__star-core,[data-mode='paper'][data-sky='atlas'] .ds-night-sky__legend-star,[data-mode='paper'][data-sky='atlas'] .ds-night-sky__head,[data-mode='paper'][data-sky='atlas'] .ds-night-sky__session{fill:var(--ink);background:var(--ink)}\n[data-mode='paper'][data-sky='atlas'] .ds-night-sky__arc--ongoing .ds-night-sky__arc-line{stroke:var(--accent)}\n[data-mode='paper'][data-sky='atlas'] .ds-night-sky__star-glow,[data-mode='paper'][data-sky='atlas'] .ds-night-sky__head-glow{opacity:0}\n@media(max-width:350px){.ds-night-sky{margin:0 12px 16px;padding:18px 10px}.ds-night-sky__legend{gap:18px}}\n"
+    }
+  ],
+  "narrative": {
+    "northStar": "日期列表",
+    "overview": "The user-selected direction is 日期列表: pale green stone surfaces, deep teal text, aligned dates, and normal app controls. Content uses real covers and recording information; interface copy stays direct.\n\nThe working layout is a narrow mobile app with scrollable content and anchored bottom navigation. Ongoing records sit on a softly tinted panel; recent records use ruled rows. The clock and annual star map remain functional views within the same theme roles.",
+    "keyCharacteristics": [
+      "Aligned date columns and real cover images.",
+      "Pale green stone background with deep teal text and controls.",
+      "Compact rectangular controls and restrained tonal separation.",
+      "Shared semantic colors across palette and night preferences."
+    ],
+    "rules": [
+      {
+        "name": "The Semantic Theme Rule",
+        "body": "Use the existing color roles so palette, night, and annual sky preferences continue to work.",
+        "section": "colors"
+      },
+      {
+        "name": "The Shared Sans Rule",
+        "body": "Both interface font aliases resolve to the same sans family. Cinzel belongs to the explicitly requested Roman dial and the year within the annual sky; it does not replace interface headings.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Content Rule",
+        "body": "Separate recording content with tint and thin rules; reserve elevation for transient controls and sheets.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do use the semantic color roles for new controls.",
+      "Do keep dates aligned and numerals tabular in date columns.",
+      "Do show complete rectangular or square covers according to media format.",
+      "Do keep keyboard focus visible and respect reduced motion.",
+      "Do use direct labels for recording, review, and settings."
+    ],
+    "donts": [
+      "Don't reintroduce scattered or rotated covers into working lists.",
+      "Don't add quotes, lyrical headings, emotional prompts, or personified empty states.",
+      "Don't add shelf boards, film perforations, or record decorations to cover grids.",
+      "Don't replace user palette, night, or annual star-map preferences with fixed default colors."
+    ]
+  }
+}

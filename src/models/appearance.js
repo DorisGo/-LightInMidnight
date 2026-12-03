@@ -11,19 +11,19 @@ export const APPEARANCE_STORAGE_KEY = 'light-in-midnight-appearance'
 export const DEFAULT_APPEARANCE = { palette: 'candle', mode: 'paper', sky: 'glow' }
 
 export const PALETTE_OPTIONS = /** @type {{ value: Palette, label: string, hint: string, swatches: string[] }[]} */ ([
-  { value: 'candle', label: 'Candle', hint: 'Indigo ink, with a little warm light', swatches: ['#f6f2e9', '#3f3d89', '#f2b457'] },
-  { value: 'indigo', label: 'Indigo', hint: 'One ink, all the way through', swatches: ['#f5f5f0', '#3f3d89', '#15143a'] },
-  { value: 'amber', label: 'Amber', hint: 'Old paper and a desk lamp', swatches: ['#f4ede0', '#5b3a1f', '#f0a640'] },
+  { value: 'candle', label: '青绿', hint: '浅石色与深青文字', swatches: ['#f4f6f3', '#203c40', '#355b58'] },
+  { value: 'indigo', label: '蓝灰', hint: '冷白底与蓝灰文字', swatches: ['#f2f5f8', '#293e54', '#3c5877'] },
+  { value: 'amber', label: '暖褐', hint: '浅暖灰与褐色文字', swatches: ['#f6f4ef', '#493f31', '#6f5940'] },
 ])
 
 export const MODE_OPTIONS = /** @type {{ value: Mode, label: string }[]} */ ([
-  { value: 'paper', label: 'Paper' },
-  { value: 'night', label: 'Night' },
+  { value: 'paper', label: '浅色' },
+  { value: 'night', label: '深色' },
 ])
 
 export const SKY_OPTIONS = /** @type {{ value: Sky, label: string }[]} */ ([
-  { value: 'glow', label: 'Glowing sky' },
-  { value: 'atlas', label: 'Ink star atlas' },
+  { value: 'glow', label: '深色星图' },
+  { value: 'atlas', label: '浅色星图' },
 ])
 
 /**

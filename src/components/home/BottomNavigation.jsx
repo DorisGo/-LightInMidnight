@@ -1,3 +1,4 @@
+import { translate } from '../../lib/i18n.js'
 import { useNavigate, useLocation } from 'react-router-dom'
 import './BottomNavigation.css'
 
@@ -44,34 +45,34 @@ export default function BottomNavigation() {
   const navigate = useNavigate()
   const location = useLocation()
   const isHome = location.pathname === '/'
-  const isTimeline = location.pathname === '/timeline'
+  const isTimeline = ['/timeline', '/annual'].includes(location.pathname)
   const isSettings = location.pathname === '/settings'
 
   return (
-    <nav className="bottom-nav">
+    <nav className="bottom-nav" aria-label={translate("主导航")}>
       <button
         className={`nav-item ${isHome ? 'active' : ''}`}
         onClick={() => navigate('/')}
-        aria-label="home"
+        aria-current={isHome ? 'page' : undefined} aria-label={translate("首页")}
       >
         <HomeIcon active={isHome} />
-        <span>home</span>
+        <span>{translate("首页")}</span>
       </button>
       <button
         className={`nav-item ${isTimeline ? 'active' : ''}`}
         onClick={() => navigate('/timeline')}
-        aria-label="timeline"
+        aria-current={isTimeline ? 'page' : undefined} aria-label={translate("回看")}
       >
         <TimelineIcon />
-        <span>timeline</span>
+        <span>{translate("回看")}</span>
       </button>
       <button
         className={`nav-item ${isSettings ? 'active' : ''}`}
         onClick={() => navigate('/settings')}
-        aria-label="settings"
+        aria-current={isSettings ? 'page' : undefined} aria-label={translate("设置")}
       >
         <SettingsIcon />
-        <span>settings</span>
+        <span>{translate("设置")}</span>
       </button>
     </nav>
   )

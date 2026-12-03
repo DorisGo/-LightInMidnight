@@ -32,9 +32,9 @@ import { isSpan, traceEndDate } from '../models/trace'
 export const SIZE = 360
 export const CENTER = SIZE / 2
 
-const STAR_BAND = { inner: 108, outer: 142 }
-const ARC_OUTER = 94
-const ARC_STEP = 8
+const STAR_BAND = { inner: 54, outer: 140 }
+const ARC_OUTER = 114
+const ARC_STEP = 10
 const ARC_LANES = 6
 
 const DAY_MS = 24 * 60 * 60 * 1000

@@ -1,3 +1,4 @@
+import { translate } from '../../lib/i18n.js'
 import TimelineItem from './TimelineItem'
 import './TimelineGroup.css'
 
@@ -13,7 +14,7 @@ export default function TimelineGroup({ label, traces, highlightId = null, onSel
 
   return (
     <section className="timeline-group">
-      <h2 className="timeline-group__label">{label}</h2>
+      <h2 className="timeline-group__label">{translate(label)}</h2>
       <div className="timeline-group__items">
         {traces.map((trace) => (
           <TimelineItem

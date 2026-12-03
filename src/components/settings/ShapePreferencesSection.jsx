@@ -1,3 +1,4 @@
+import { translate } from '../../lib/i18n.js'
 import { useState } from 'react'
 import { TRACE_CATEGORIES } from '../../models/trace'
 import { useShapePreferences } from '../../context/ShapePreferenceContext'
@@ -15,10 +16,8 @@ export default function ShapePreferencesSection() {
 
   return (
     <section className="shape-preferences">
-      <h2 className="shape-preferences__title">Shape Preferences</h2>
-      <p className="shape-preferences__hint">
-        Choose how each trace type appears on your canvas.
-      </p>
+      <h2 className="shape-preferences__title">{translate("记录符号")}</h2>
+      <p className="shape-preferences__hint">{translate("选择各类别在钟盘与星图中的符号。")}</p>
 
       <div className="shape-preferences__list">
         {TRACE_CATEGORIES.map((category) => (

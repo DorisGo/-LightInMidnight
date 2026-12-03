@@ -70,11 +70,11 @@ export const TRACE_CATEGORIES = ['book', 'movie', 'music', 'place', 'other']
 
 /** @type {Record<TraceCategory, string>} */
 export const CATEGORY_LABELS = {
-  book: 'Book',
-  movie: 'Movie',
-  music: 'Music',
-  place: 'Place',
-  other: 'Other',
+  book: '书籍',
+  movie: '影视',
+  music: '音乐',
+  place: '地点',
+  other: '日常',
 }
 
 /** Categories that usually take more than a day to meet. */
@@ -82,9 +82,9 @@ export const SPAN_CATEGORIES = ['book']
 
 /** @type {Record<SpanStatus, string>} */
 export const SPAN_STATUS_LABELS = {
-  ongoing: 'Still with it',
-  finished: 'Finished',
-  paused: 'Set aside',
+  ongoing: '进行中',
+  finished: '已完成',
+  paused: '已搁置',
 }
 
 /** @type {Record<TraceCategory, MarkType>} */

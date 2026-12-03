@@ -1,3 +1,4 @@
+import { translate } from '../../lib/i18n.js'
 import ImageUpload from './ImageUpload'
 import { isLocalImage } from '../../lib/localImages'
 import CoverImage from './CoverImage'
@@ -114,14 +115,14 @@ export default function TraceForm({ heading, initial, onBack, onSubmit, classNam
       onSubmit={handleSubmit}
     >
       <div className="add-trace-flow__entry-header">
-        <button type="button" className="add-trace-flow__back" onClick={onBack} aria-label="返回">
+        <button type="button" className="add-trace-flow__back" onClick={onBack} aria-label={translate("返回")}>
           ‹
         </button>
-        <h2 className="add-trace-flow__entry-title">{heading}</h2>
+        <h2 className="add-trace-flow__entry-title">{translate(heading)}</h2>
       </div>
 
       <fieldset className="add-trace-flow__field">
-        <legend className="add-trace-flow__label">What was it?</legend>
+        <legend className="add-trace-flow__label">{translate("类别")}</legend>
         <div className="add-trace-flow__categories">
           {TRACE_CATEGORIES.map((type) => (
             <button
@@ -129,19 +130,17 @@ export default function TraceForm({ heading, initial, onBack, onSubmit, classNam
               type="button"
               className={`add-trace-flow__category ${category === type ? 'active' : ''}`}
               onClick={() => handleCategory(type)}
-              aria-label={CATEGORY_LABELS[type]}
+              aria-label={translate(CATEGORY_LABELS[type])}
             >
               <CategoryIcon type={type} />
-              <span>{CATEGORY_LABELS[type]}</span>
+              <span>{translate(CATEGORY_LABELS[type])}</span>
             </button>
           ))}
         </div>
       </fieldset>
 
       <div className="add-trace-flow__field">
-        <label className="add-trace-flow__label" htmlFor="trace-memory">
-          What would you like to remember?
-        </label>
+        <label className="add-trace-flow__label" htmlFor="trace-memory">{translate("名称")}</label>
         <div className="trace-form__title-row">
           {picked && (
             <CoverImage className="trace-form__cover" src={picked.cover} alt="" />
@@ -150,7 +149,7 @@ export default function TraceForm({ heading, initial, onBack, onSubmit, classNam
             id="trace-memory"
             className="add-trace-flow__input"
             type="text"
-            placeholder="e.g. A book, a movie, a song..."
+            placeholder={translate("输入名称或搜索作品")}
             value={memory}
             onChange={(e) => handleMemory(e.target.value)}
             autoComplete="off"
@@ -168,28 +167,24 @@ export default function TraceForm({ heading, initial, onBack, onSubmit, classNam
       </div>
 
       <fieldset className="add-trace-flow__field">
-        <legend className="add-trace-flow__label">How long were you together?</legend>
+        <legend className="add-trace-flow__label">{translate("记录方式")}</legend>
         <div className="trace-form__choices">
           <button
             type="button"
             className={`trace-form__choice ${!lasting ? 'active' : ''}`}
             onClick={() => handleLasting(false)}
-          >
-            A single day
-          </button>
+          >{translate("单日")}</button>
           <button
             type="button"
             className={`trace-form__choice ${lasting ? 'active' : ''}`}
             onClick={() => handleLasting(true)}
-          >
-            A while
-          </button>
+          >{translate("持续一段时间")}</button>
         </div>
       </fieldset>
 
       <label className="add-trace-flow__field">
         <span className="add-trace-flow__label">
-          {lasting ? 'When did it begin?' : 'When did you meet it?'}
+          {lasting ? translate("开始日期") : translate("记录日期")}
         </span>
         <input
           className="add-trace-flow__input add-trace-flow__date"
@@ -201,7 +196,7 @@ export default function TraceForm({ heading, initial, onBack, onSubmit, classNam
 
       {lasting && (
         <fieldset className="add-trace-flow__field">
-          <legend className="add-trace-flow__label">Where are you with it now?</legend>
+          <legend className="add-trace-flow__label">{translate("当前状态")}</legend>
           <div className="trace-form__choices">
             {STATUSES.map((value) => (
               <button
@@ -210,7 +205,7 @@ export default function TraceForm({ heading, initial, onBack, onSubmit, classNam
                 className={`trace-form__choice ${status === value ? 'active' : ''}`}
                 onClick={() => setStatus(value)}
               >
-                {SPAN_STATUS_LABELS[value]}
+                {translate(SPAN_STATUS_LABELS[value])}
               </button>
             ))}
           </div>
@@ -220,7 +215,7 @@ export default function TraceForm({ heading, initial, onBack, onSubmit, classNam
       {needsEnd && (
         <label className="add-trace-flow__field">
           <span className="add-trace-flow__label">
-            {status === 'finished' ? 'When did it end?' : 'When did you set it down?'}
+            {status === 'finished' ? translate("完成日期") : translate("搁置日期")}
           </span>
           <input
             className="add-trace-flow__input add-trace-flow__date"
@@ -230,25 +225,23 @@ export default function TraceForm({ heading, initial, onBack, onSubmit, classNam
             onChange={(e) => setEndValue(e.target.value)}
           />
           {endBeforeStart && (
-            <span className="trace-form__error">It can't end before it began.</span>
+            <span className="trace-form__error">{translate("结束日期不能早于开始日期。")}</span>
           )}
         </label>
       )}
 
       <label className="add-trace-flow__field">
-        <span className="add-trace-flow__label">Would you like to leave a note?</span>
+        <span className="add-trace-flow__label">{translate("备注")}</span>
         <textarea
           className="add-trace-flow__textarea"
-          placeholder="Write something..."
+          placeholder={translate("备注（可选）")}
           value={note}
           onChange={(e) => setNote(e.target.value)}
           rows={3}
         />
       </label>
 
-      <button type="submit" className="add-trace-flow__save" disabled={!canSave}>
-        Save
-      </button>
+      <button type="submit" className="add-trace-flow__save" disabled={!canSave}>{translate("保存")}</button>
 
       {children}
     </form>

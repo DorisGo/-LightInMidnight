@@ -1,3 +1,4 @@
+import { translate, uiLocale } from '../lib/i18n.js'
 import { useEffect, useMemo, useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import { useTraces } from '../context/TraceContext'
@@ -22,6 +23,7 @@ import './TimelinePage.css'
 
 export default function TimelinePage() {
   const { traces } = useTraces()
+  const locale = uiLocale()
   const [searchParams] = useSearchParams()
   const focusId = searchParams.get('trace')
   const focusTrace = focusId ? traces.find((trace) => trace.id === focusId) : null
@@ -43,20 +45,20 @@ export default function TimelinePage() {
 
   const periodTitle = useMemo(
     () => getPeriodTitle(mode, referenceDate),
-    [mode, referenceDate],
+    [mode, referenceDate, locale],
   )
   const groups = useMemo(
     () => groupTraces(traces, mode, referenceDate),
-    [traces, mode, referenceDate],
+    [traces, mode, referenceDate, locale],
   )
   const hasVisibleGroups = groups.some((group) => group.traces.length > 0)
   const albumDays = useMemo(
     () => (mode === 'week' ? buildWeekAlbum(traces, referenceDate) : []),
-    [traces, mode, referenceDate],
+    [traces, mode, referenceDate, locale],
   )
 
   const selectedKey = toDateInputValue(selectedDay)
-  const selectedDayLabel = selectedDay.toLocaleDateString('en-US', { month: 'long', day: 'numeric' })
+  const selectedDayLabel = selectedDay.toLocaleDateString(uiLocale(), { month: 'long', day: 'numeric' })
   const dayTraces = useMemo(
     () => tracesOnDay(traces, selectedDay),
     [traces, selectedDay],
@@ -108,7 +110,7 @@ export default function TimelinePage() {
                   onSelect={setPreviewTrace}
                 />
               ) : (
-                <p className="timeline-day__empty">{selectedDayLabel} · A quiet day.</p>
+                <p className="timeline-day__empty">{selectedDayLabel}{translate("· 暂无记录")}</p>
               )}
             </div>
           </>
@@ -122,7 +124,7 @@ export default function TimelinePage() {
             {groups.map((group) => (
               <TimelineGroup
                 key={group.key}
-                label={group.label}
+                label={translate(group.label)}
                 traces={group.traces}
                 highlightId={focusId}
                 onSelect={setPreviewTrace}
@@ -134,25 +136,25 @@ export default function TimelinePage() {
             <WeekAlbum days={albumDays} onSelect={setPreviewTrace} />
           ) : (
             <div className="timeline-empty">
-              <p className="timeline-empty__title">A quiet week.</p>
-              <p className="timeline-empty__hint">Nothing left here yet.</p>
+              <p className="timeline-empty__title">{translate("本周暂无记录")}</p>
+              <p className="timeline-empty__hint">{translate("可以切换日期查看。")}</p>
             </div>
           )
         ) : traces.length === 0 ? (
           <div className="timeline-empty">
-            <p className="timeline-empty__title">No traces yet.</p>
-            <p className="timeline-empty__hint">Leave your first trace.</p>
+            <p className="timeline-empty__title">{translate("暂无记录")}</p>
+            <p className="timeline-empty__hint">{translate("在首页新增记录。")}</p>
           </div>
         ) : !hasVisibleGroups ? (
           <div className="timeline-empty">
-            <p className="timeline-empty__title">No traces in this period.</p>
-            <p className="timeline-empty__hint">Try another view, or leave a new trace.</p>
+            <p className="timeline-empty__title">{translate("这段时间暂无记录")}</p>
+            <p className="timeline-empty__hint">{translate("可以切换日期或视图。")}</p>
           </div>
         ) : (
           groups.map((group) => (
             <TimelineGroup
               key={group.key}
-              label={group.label}
+              label={translate(group.label)}
               traces={group.traces}
               highlightId={focusId}
               onSelect={setPreviewTrace}

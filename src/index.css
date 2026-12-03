@@ -1,80 +1,10 @@
-/*
- * Themes: data-mode (paper | night) × data-palette (candle | indigo | amber).
- * Candle on paper is the default.
- * Components only read the tokens below; raw colors live here.
- */
-[data-mode='paper'][data-palette='indigo'] {
-  --bg: #f5f5f0;
-  --paper: #f7f4ec;
-  --ink: #3f3d89;
-  --accent: #3f3d89;
-  --sky: #1c1a44;
-  --sky-deep: #131232;
-  --star: #f4efdf;
-  --star-accent: #f4efdf;
-  --star-glow: 1;
-}
-
-:root,
-[data-mode='paper'][data-palette='candle'] {
-  --bg: #f6f2e9;
-  --paper: #faf6ec;
-  --ink: #3f3d89;
-  --accent: #c47f1f;
-  --sky: #1c1a44;
-  --sky-deep: #131232;
-  --star: #f6e7c4;
-  --star-accent: #f2b457;
-  --star-glow: 1;
-}
-
-[data-mode='paper'][data-palette='amber'] {
-  --bg: #f4ede0;
-  --paper: #f8f1e3;
-  --ink: #5b3a1f;
-  --accent: #b86b12;
-  --sky: #2b1c10;
-  --sky-deep: #1b1109;
-  --star: #f6dfae;
-  --star-accent: #f0a640;
-  --star-glow: 1;
-}
-
-[data-mode='night'][data-palette='indigo'] {
-  --bg: #15143a;
-  --paper: #1d1b47;
-  --ink: #ece8f7;
-  --accent: #b9b4ff;
-  --sky: #1d1b47;
-  --sky-deep: #15143a;
-  --star: #f4efdf;
-  --star-accent: #f4efdf;
-  --star-glow: 1;
-}
-
-[data-mode='night'][data-palette='candle'] {
-  --bg: #15143a;
-  --paper: #1d1b47;
-  --ink: #efe9dc;
-  --accent: #f2b457;
-  --sky: #1d1b47;
-  --sky-deep: #15143a;
-  --star: #f8dca0;
-  --star-accent: #f2b457;
-  --star-glow: 1;
-}
-
-[data-mode='night'][data-palette='amber'] {
-  --bg: #1c130c;
-  --paper: #261a10;
-  --ink: #f3e3c3;
-  --accent: #f0a640;
-  --sky: #261a10;
-  --sky-deep: #1c130c;
-  --star: #f6dfae;
-  --star-accent: #f0a640;
-  --star-glow: 1;
-}
+/* Light, teal-based recording system; saved appearance choices retain their roles. */
+:root,[data-mode='paper'][data-palette='candle']{--bg:#f4f6f3;--paper:#f8faf7;--ink:#203c40;--accent:#355b58;--surface:#e5ece5;--muted:#5d716b;--line:#d5dfd6;--on-accent:#fff;--sky:#203637;--sky-deep:#17292b;--star:#e4eee5;--star-accent:#bed9ca;--star-glow:0}
+[data-mode='paper'][data-palette='indigo']{--bg:#f2f5f8;--paper:#f8fafc;--ink:#293e54;--accent:#3c5877;--surface:#e5ebf1;--muted:#617187;--line:#d3dde7;--on-accent:#fff;--sky:#243548;--sky-deep:#192738;--star:#e5edf7;--star-accent:#c5d6ed;--star-glow:0}
+[data-mode='paper'][data-palette='amber']{--bg:#f6f4ef;--paper:#faf9f5;--ink:#493f31;--accent:#6f5940;--surface:#ece7dd;--muted:#786b58;--line:#dfd8ca;--on-accent:#fff;--sky:#383027;--sky-deep:#29231c;--star:#f0e8d8;--star-accent:#dfcba6;--star-glow:0}
+[data-mode='night'][data-palette='candle']{--bg:#1e2929;--paper:#273434;--ink:#e9f0e9;--accent:#b8d3c2;--surface:#2b3b38;--muted:#a9bdb3;--line:#435550;--on-accent:#20332d;--sky:#243736;--sky-deep:#192828;--star:#e4eee5;--star-accent:#bed9ca;--star-glow:0}
+[data-mode='night'][data-palette='indigo']{--bg:#202936;--paper:#293547;--ink:#e7edf5;--accent:#bfd0e8;--surface:#303e50;--muted:#afbed0;--line:#47576c;--on-accent:#24344b;--sky:#27384d;--sky-deep:#1d2a3a;--star:#e5edf7;--star-accent:#c5d6ed;--star-glow:0}
+[data-mode='night'][data-palette='amber']{--bg:#2c2923;--paper:#373228;--ink:#efe9dd;--accent:#dfc9a7;--surface:#3e382d;--muted:#c1b49f;--line:#595040;--on-accent:#40311e;--sky:#393226;--sky-deep:#282319;--star:#f0e8d8;--star-accent:#dfcba6;--star-glow:0}
 
 /* Native controls (date pickers, scrollbars) follow the time of day. */
 [data-mode='night'] {
@@ -93,10 +23,10 @@
 :root,
 [data-mode] {
   --primary: var(--ink);
-  --primary-light: color-mix(in srgb, var(--ink) 55%, transparent);
+  --primary-light: var(--muted);
   --stroke: 1.8px;
-  --serif: 'Cormorant Garamond', 'Noto Serif SC', Georgia, serif;
-  --sans: 'DM Sans', system-ui, sans-serif;
+  --serif: 'DM Sans', 'Noto Sans SC', system-ui, sans-serif;
+  --sans: 'DM Sans', 'Noto Sans SC', system-ui, sans-serif;
 }
 
 
@@ -152,3 +82,15 @@ a {
   overflow: hidden;
   position: relative;
 }
+
+:root{accent-color:var(--accent);scrollbar-color:var(--line) var(--bg);scrollbar-width:thin}
+::selection{background:var(--accent);color:var(--on-accent)}
+input,textarea,select{font:inherit;color:var(--ink);caret-color:var(--accent)}
+input::placeholder,textarea::placeholder{color:var(--muted);opacity:1}
+:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+button:disabled{opacity:.45;cursor:not-allowed}
+button,a,input,textarea,select{-webkit-tap-highlight-color:transparent}
+@media(hover:hover){button:not(:disabled):hover,a:hover{filter:brightness(.94)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+[data-mode='paper']{color-scheme:light}

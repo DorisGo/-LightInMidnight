@@ -1,0 +1,14 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "design-system-font",
+        "value": "noto serif sc",
+        "createdAt": "2026-12-03T07:08:35.896Z",
+        "reason": "Agent: src/lib/annualPoster.js intentionally uses Noto Serif SC for the existing PNG poster export; this is an export-specific typeface, separate from the application UI and Roman dial."
+      }
+    ]
+  }
+}

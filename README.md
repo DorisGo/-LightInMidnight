@@ -65,6 +65,24 @@ Type a title and Light In Midnight looks it up across books, films, series and m
 | **Month** | 按日期排列的列表 |
 | **Year** | 一张星图。一年是一个圆，瞬间是星星，读过的书是内圈的弧线，同一个月的星星连成星座 |
 
+### 📚 Annual collections & posters
+
+Open **Home → 年度收藏** to browse an entire year's books, films/series, and music.
+All categories use a minimal cover grid: portrait covers for books and films, square covers for music. Pages and exported posters contain factual record information only, with no quotes or decorative slogans.
+
+- Choose a year and hide individual works before exporting; the preview and downloaded PNG are identical.
+- Open **视图** in the top-right corner to adjust cover size, or use **一屏显示** to fit the complete category into the viewport for screenshots. The overview shows completion months under book covers. View size does not change the fixed four-column PNG layout.
+- Books and lasting film/series records count in their **completion year**; ongoing/paused records are excluded. Single-day legacy records count on their encounter date. Music counts on its encounter date.
+- Repeated encounters with the same catalog ID merge into one work. Manual records merge by normalized title and subtitle; different catalog editions remain separate.
+- PNGs include totals. Book captions use lowercase completion-month abbreviations (jan–dec) in place of item numbers; film and music captions show titles without sequence numbers. Collections above 48 works split into numbered pages, preserving every selected work. Uploaded images work offline; missing/unavailable covers become title cards.
+- NeoDB covers are loaded through a bounded, image-only `/api/cover` endpoint so they can be embedded in PNGs. Vercel deploys the endpoint; Vite dev/preview use the same handler. Static-only hosts need an equivalent endpoint for remote-cover exports.
+
+Design previews are in [`docs/mockups`](docs/mockups), using example data only.
+
+### Language
+
+Open **Settings → 语言** to switch between **中文** and **English**. The preference is saved on this device. Interface text, dates and poster labels follow the selected language; record titles, notes and catalog metadata retain their original text.
+
 ### 🕯 Paper & Night
 Three palettes — **Candle** (default), **Indigo** and **Amber** — each in two moods:
 **Paper** for the day, **Night** for the dark.
@@ -140,6 +158,20 @@ WebKit checks complement device testing; they do not replace testing the iOS pho
 
 ---
 
+## Demo data
+
+Open `/annual?demo=1` or use **Settings → 示例数据 → 进入演示模式**. This creates a separate example collection with 24 catalog works and 28 encounters, including completed, ongoing and paused books, past-year records, and a repeat film viewing. Dates vary when regenerated; catalog titles and covers stay matched.
+
+The top banner exits demo mode. Edits and deletions in demo mode use a separate storage key and do not modify personal records. Settings also provides **重新生成日期**. Demo mode survives reloads within the same tab.
+
+## Annual collection checks
+
+```bash
+npm run test:annual
+```
+
+This runs date/deduplication and cover-endpoint unit checks, builds the app, and tests annual browsing, selection, local image export while offline, multi-page PNG downloads, and narrow layouts in Chromium and WebKit. Run `npx playwright test` after building to include the existing offline image regression checks.
+
 ## Tech Stack
 
 | Category | Technology |
@@ -180,7 +212,7 @@ docs                 # product vision and philosophy
 - A home canvas that grows with every trace
 - Month as a wall of covers
 - Cloud sync
-- Export
+- Full data backup and restore
 - Search
 
 ---

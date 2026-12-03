@@ -11,7 +11,7 @@ import './TraceThumb.css'
 export default function TraceThumb({ trace, width = 34, className = '' }) {
   const { getMarkForTrace } = useShapePreferences()
   const [brokenSource, setBrokenSource] = useState(null)
-  const height = Math.round(width * 1.42)
+  const height = trace.category === 'music' ? width : Math.round(width * 1.42)
 
   if (trace.cover && brokenSource !== trace.cover) {
     return (

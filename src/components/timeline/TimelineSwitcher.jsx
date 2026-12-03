@@ -1,12 +1,13 @@
+import { translate } from '../../lib/i18n.js'
 import './TimelineSwitcher.css'
 
 /** @typedef {import('../../lib/timeline').TimelineMode} TimelineMode */
 
 const MODES = [
-  { value: 'calendar', label: 'Calendar' },
-  { value: 'week', label: 'Week' },
-  { value: 'month', label: 'Month' },
-  { value: 'year', label: 'Year' },
+  { value: 'calendar', label: '月历' },
+  { value: 'week', label: '本周' },
+  { value: 'month', label: '月份' },
+  { value: 'year', label: '年度' },
 ]
 
 /**
@@ -14,7 +15,7 @@ const MODES = [
  */
 export default function TimelineSwitcher({ mode, onModeChange }) {
   return (
-    <div className="timeline-switcher" role="tablist" aria-label="Timeline view">
+    <div className="timeline-switcher" role="tablist" aria-label={translate("回看视图")}>
       {MODES.map(({ value, label }) => (
         <button
           key={value}
@@ -24,7 +25,7 @@ export default function TimelineSwitcher({ mode, onModeChange }) {
           className={`timeline-switcher__option ${mode === value ? 'active' : ''}`}
           onClick={() => onModeChange(value)}
         >
-          {label}
+          {translate(label)}
         </button>
       ))}
     </div>

@@ -1,3 +1,4 @@
+import { translate } from '../../lib/i18n.js'
 import { useAppearance } from '../../context/AppearanceContext'
 import { PALETTE_OPTIONS, MODE_OPTIONS, SKY_OPTIONS } from '../../models/appearance'
 import './AppearanceSection.css'
@@ -8,7 +9,7 @@ import './AppearanceSection.css'
  */
 function Segmented({ label, options, value, onChange }) {
   return (
-    <div className="appearance__segmented" role="radiogroup" aria-label={label}>
+    <div className="appearance__segmented" role="radiogroup" aria-label={translate(label)}>
       {options.map((option) => (
         <button
           key={option.value}
@@ -18,7 +19,7 @@ function Segmented({ label, options, value, onChange }) {
           className={`appearance__segment ${value === option.value ? 'active' : ''}`}
           onClick={() => onChange(option.value)}
         >
-          {option.label}
+          {translate(option.label)}
         </button>
       ))}
     </div>
@@ -30,10 +31,10 @@ export default function AppearanceSection() {
 
   return (
     <section className="appearance">
-      <h2 className="appearance__title">Appearance</h2>
-      <p className="appearance__hint">The light your traces are kept in.</p>
+      <h2 className="appearance__title">{translate("外观")}</h2>
+      <p className="appearance__hint">{translate("选择配色与显示模式。")}</p>
 
-      <div className="appearance__palettes" role="radiogroup" aria-label="Palette">
+      <div className="appearance__palettes" role="radiogroup" aria-label={translate("配色")}>
         {PALETTE_OPTIONS.map((option) => (
           <button
             key={option.value}
@@ -49,17 +50,17 @@ export default function AppearanceSection() {
               ))}
             </span>
             <span className="appearance__palette-text">
-              <span className="appearance__palette-name">{option.label}</span>
-              <span className="appearance__palette-hint">{option.hint}</span>
+              <span className="appearance__palette-name">{translate(option.label)}</span>
+              <span className="appearance__palette-hint">{translate(option.hint)}</span>
             </span>
           </button>
         ))}
       </div>
 
       <div className="appearance__row">
-        <span className="appearance__label">Time of day</span>
+        <span className="appearance__label">{translate("显示模式")}</span>
         <Segmented
-          label="Time of day"
+          label={translate("显示模式")}
           options={MODE_OPTIONS}
           value={appearance.mode}
           onChange={(mode) => setAppearance({ mode })}
@@ -68,9 +69,9 @@ export default function AppearanceSection() {
 
       {appearance.mode === 'paper' && (
         <div className="appearance__row">
-          <span className="appearance__label">Year view</span>
+          <span className="appearance__label">{translate("年度星图")}</span>
           <Segmented
-            label="Year view"
+            label={translate("年度星图")}
             options={SKY_OPTIONS}
             value={appearance.sky}
             onChange={(sky) => setAppearance({ sky })}

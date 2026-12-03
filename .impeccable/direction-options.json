@@ -1,0 +1,240 @@
+{
+  "title": "Light In Midnight · 风格对比",
+  "question": "三种方案使用同一组示例记录。请展开查看完整页面，再选择你愿意每天使用的方向。钟盘、年度星图和已确认的记录功能都会保留。",
+  "options": [
+    {
+      "id": "programme",
+      "kind": "assigned",
+      "label": "月度影展",
+      "lineage": "电影资料馆节目册的日期层级",
+      "thesis": "以日期组织最近记录，封面、钟盘和在读状态保持明确主次。",
+      "palette": [
+        "#f4f6f3",
+        "#203c40",
+        "#66796b",
+        "#dfe5dd"
+      ],
+      "materials": [
+        "平整浅石色表面",
+        "深青文字",
+        "紧凑日期列"
+      ],
+      "viewport": "顶部保留小钟盘与新增；在读内容居中，最近记录按日期向下排列。",
+      "risk": "信息较紧凑，留白少于现有版本。",
+      "raised": [
+        {
+          "from": "排版样本",
+          "raise": "调节控件统一收起，不挤占封面区域。"
+        },
+        {
+          "from": "登机信息表",
+          "raise": "记录日期固定对齐，状态始终用明文表达。"
+        },
+        {
+          "from": "路线导视",
+          "raise": "选中与焦点状态采用足够清晰的对比。"
+        },
+        {
+          "from": "软件视觉规范",
+          "raise": "标题、次要信息和按钮的层级贯穿所有页面。"
+        },
+        {
+          "from": "唱片目录",
+          "raise": "封面成为主要视觉内容，不添加额外插画。"
+        }
+      ],
+      "html": ".impeccable/mocks/decision/programme.html",
+      "htmlFrame": "390x844",
+      "comp": ".impeccable/mocks/decision/programme.png"
+    },
+    {
+      "id": "catalogue",
+      "kind": "pick",
+      "label": "展览目录",
+      "lineage": "美术馆展览目录与空间导视",
+      "thesis": "让作品封面成为主体，用稳定对齐和留白组织私人记录。",
+      "palette": [
+        "#faf9f6",
+        "#252922",
+        "#526757",
+        "#dddcd5"
+      ],
+      "materials": [
+        "无纹理暖白表面",
+        "墨黑标题",
+        "灰绿色状态"
+      ],
+      "viewport": "新增与钟盘同处顶栏；在读横排，最近记录为简洁的三列封面网格。",
+      "risk": "清楚、熟悉，独特性主要来自字体与间距的精度。",
+      "kicker": "IMPECCABLE’S PICK",
+      "html": ".impeccable/mocks/decision/catalogue.html",
+      "htmlFrame": "390x844",
+      "comp": ".impeccable/mocks/decision/catalogue.png"
+    },
+    {
+      "id": "screening",
+      "kind": "challenger",
+      "catalogId": "pop-culture-shelf-streaming-title-card-wall",
+      "label": "夜间片库",
+      "verdict": "competitive",
+      "lineage": "媒体片库的封面主导与低亮度界面",
+      "thesis": "降低界面亮度，让书封与海报保留自身色彩。",
+      "palette": [
+        "#1e2425",
+        "#f0f0e9",
+        "#a1b9ac",
+        "#35413f"
+      ],
+      "materials": [
+        "深青灰表面",
+        "柔白文字",
+        "完整彩色封面"
+      ],
+      "viewport": "相同的首页任务与底部导航；在读与最近记录以更大的封面区分。",
+      "case": "媒体内容的识别感较强；保留标准网格和控件，不采用横滑片墙。",
+      "risk": "白天强光下的可读性需要额外验证。",
+      "hero": "https://impeccable.style/worlds/cards/pop-culture-shelf-streaming-title-card-wall-hero.webp",
+      "board": "https://impeccable.style/worlds/cards/pop-culture-shelf-streaming-title-card-wall.webp",
+      "html": ".impeccable/mocks/decision/screening.html",
+      "htmlFrame": "390x844",
+      "comp": ".impeccable/mocks/decision/screening.png"
+    },
+    {
+      "id": "type",
+      "kind": "challenger",
+      "catalogId": "variable-font-specimen",
+      "label": "排版样本",
+      "verdict": "declined",
+      "lineage": "排版测试界面的纯文字层级",
+      "thesis": "调节字形不是书影音记录的核心任务。",
+      "palette": [
+        "#fafafa",
+        "#181818",
+        "#566d60"
+      ],
+      "materials": [
+        "平面色彩与文字层级"
+      ],
+      "viewport": "仅保留可转移的密度或层级原则。",
+      "risk": "调节字形不是书影音记录的核心任务。",
+      "case": "调节字形不是书影音记录的核心任务。",
+      "kept": "控件与内容分离，缩放不干扰主体。"
+    },
+    {
+      "id": "mono",
+      "kind": "challenger",
+      "catalogId": "digital-design-canon-monochrome-product-marketing",
+      "label": "软件视觉规范",
+      "verdict": "declined",
+      "lineage": "中性尺度与一致控件",
+      "thesis": "偏向产品展示，个人记录的识别感较弱。",
+      "palette": [
+        "#f8f8f6",
+        "#242424",
+        "#69716a"
+      ],
+      "materials": [
+        "平面色彩与文字层级"
+      ],
+      "viewport": "仅保留可转移的密度或层级原则。",
+      "risk": "偏向产品展示，个人记录的识别感较弱。",
+      "case": "偏向产品展示，个人记录的识别感较弱。",
+      "kept": "保持所有页面的信息层级一致。"
+    },
+    {
+      "id": "pass",
+      "kind": "challenger",
+      "catalogId": "vernacular-ephemera-boarding-pass-and-gate-board",
+      "label": "出行信息表",
+      "verdict": "declined",
+      "lineage": "时间优先的紧凑信息组织",
+      "thesis": "交通状态和凭证语义不符合个人记录。",
+      "palette": [
+        "#f5f5ef",
+        "#20262c",
+        "#af692d"
+      ],
+      "materials": [
+        "平面色彩与文字层级"
+      ],
+      "viewport": "仅保留可转移的密度或层级原则。",
+      "risk": "交通状态和凭证语义不符合个人记录。",
+      "case": "交通状态和凭证语义不符合个人记录。",
+      "kept": "时间顺序与日期固定对齐。"
+    },
+    {
+      "id": "transit",
+      "kind": "challenger",
+      "catalogId": "wayfinding-cartography-signage-midnight-transit-diagram",
+      "label": "城市导视",
+      "verdict": "declined",
+      "lineage": "路线导视的对比与状态表达",
+      "thesis": "多路线和节点会让简单分类变复杂。",
+      "palette": [
+        "#172d43",
+        "#f5f5ec",
+        "#c25548"
+      ],
+      "materials": [
+        "平面色彩与文字层级"
+      ],
+      "viewport": "仅保留可转移的密度或层级原则。",
+      "risk": "多路线和节点会让简单分类变复杂。",
+      "case": "多路线和节点会让简单分类变复杂。",
+      "kept": "明确选中和焦点状态。"
+    },
+    {
+      "id": "sleeve",
+      "kind": "challenger",
+      "catalogId": "brand-identity-canon-saville-catalog-sleeve",
+      "label": "唱片目录",
+      "verdict": "declined",
+      "lineage": "封面主导的目录身份",
+      "thesis": "编号和色块编码会隐藏书名，违背已确认的偏好。",
+      "palette": [
+        "#151919",
+        "#f5f5ed",
+        "#727b70"
+      ],
+      "materials": [
+        "平面色彩与文字层级"
+      ],
+      "viewport": "仅保留可转移的密度或层级原则。",
+      "risk": "编号和色块编码会隐藏书名，违背已确认的偏好。",
+      "case": "编号和色块编码会隐藏书名，违背已确认的偏好。",
+      "kept": "让封面承担主要视觉内容。"
+    }
+  ],
+  "canon": true,
+  "canonCard": {
+    "kind": "canon",
+    "label": "标准记录工具",
+    "thesis": "采用熟悉的手机记录界面，清晰与可预期优先。",
+    "palette": [
+      "#ffffff",
+      "#222722",
+      "#58665c"
+    ],
+    "materials": [
+      "标准列表",
+      "原生控件",
+      "清晰分隔"
+    ],
+    "viewport": "明确新增、在读与最近记录，标准底部导航，钟盘保留在顶栏。",
+    "risk": "风格更通用，个人识别度较低。",
+    "html": ".impeccable/mocks/decision/canon.html",
+    "htmlFrame": "390x844",
+    "comp": ".impeccable/mocks/decision/canon.png"
+  },
+  "reroll": {
+    "registers": [
+      "safer",
+      "bolder"
+    ]
+  },
+  "steer": true,
+  "buildPath": {
+    "value": "code",
+    "toggle": true
+  }
+}
