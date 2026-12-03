@@ -486,10 +486,10 @@
     {
       "name": "Ongoing record panel",
       "kind": "card",
-      "refersTo": "card-reading",
-      "description": "Tinted ongoing-record container.",
-      "html": "<article class=\"ds-reading\"><strong>山茶文具店</strong><p>书籍 · 进行中</p></article>",
-      "css": ".ds-reading{font-family:var(--sans,DM Sans,Noto Sans SC,system-ui,sans-serif);background:var(--surface,#e5ece5);color:var(--ink,#203c40);border-radius:5px;padding:15px}.ds-reading strong{font-size:17px;font-weight:500;line-height:1.5}.ds-reading p{color:var(--muted,#5d716b);font-size:12px;line-height:1.5;margin:4px 0 8px}"
+      "refersTo": "cover-reading",
+      "description": "Current reading: staggered, slightly tilted covers on the page canvas with visible actions.",
+      "html": "<article class=\"ds-reading\"><div class=\"ds-reading__cover\">封面</div><p>山茶文具店</p><button>记录今天</button><button>读完</button></article>",
+      "css": ".ds-reading{display:flex;flex-direction:column;align-items:center;color:var(--ink);width:150px}.ds-reading__cover{display:grid;place-items:center;width:104px;height:148px;background:var(--surface);transform:rotate(-5deg);box-shadow:3px 12px 20px color-mix(in srgb,var(--ink) 18%,transparent);margin-bottom:13px}.ds-reading p{font-size:14px;line-height:1.6}.ds-reading button{min-height:44px;font-size:11px;color:var(--muted);background:none;border:0}"
     },
     {
       "name": "Bottom navigation destination",

@@ -11,13 +11,13 @@ Mode: Operate. Mobile recording and review; home, add/edit, timeline, annual and
 
 ## Direction contract
 
-THESIS: Dates form a stable scanning column beside actual records. Home starts with the Roman dial and current reading; history belongs to review, decorative scattered covers and poetic copy leave the working screen.
+THESIS: Dates form a stable scanning column beside actual records. Home starts with the Roman dial and current reading; history belongs to review, ongoing reading uses the user-confirmed scattered floating covers; poetic copy stays out.
 
 OWN-WORLD: Restrained pale green stone #f4f6f3, deep teal #203c40 and #355b58, tinted separators and subtle green panels. Clear sans typography, compact date rows, modest rectangular controls. The user operates a phone in mixed indoor/daylight, so the default is light; an existing night preference stays supported.
 
 STORY: Recognize what is in progress, add a record immediately, open history in review, then review the year. Existing dial, annual star map, storage and recording capabilities remain.
 
-FIRST VIEWPORT: Mobile header holds product name and 新增. Date sits above a centered 280px Roman 24-hour dial (260px on narrow phones), followed by ongoing reading with a direct completion action. Home has no recent-record list; the annual collection link follows ongoing reading. Review retains the date column, cover and title/metadata. Bottom navigation stays anchored. Date alignment is the signature; the home dial directly exposes record points, with a separate expand control. The annual sky keeps real record points and duration arcs on a deep blue field, with peripheral lowercase month labels, a modest year/count header and a static faint background. One brief panel entrance, no decorative continuous motion.
+FIRST VIEWPORT: Mobile header holds product name and 新增. Date sits above a centered 280px Roman 24-hour dial (260px on narrow phones), followed by ongoing reading as two staggered columns of slightly tilted covers with soft offset shadows, titles and direct log/finish actions. Home has no recent-record list; the annual collection link follows ongoing reading. Review retains the date column, cover and title/metadata. Bottom navigation stays anchored. Date alignment is the signature; the home dial directly exposes record points, with a separate expand control. The annual sky keeps real record points and duration arcs on a deep blue field, with peripheral lowercase month labels, a modest year/count header and a static faint background. One brief panel entrance, no decorative continuous motion.
 
 FORM: Monthly film programme, candidate 4, seed:68468b3c4253db29. User chose the date-list sketch; translate only palette, type, density and aligned dates into normal app controls.
 

@@ -36,7 +36,27 @@ export default function Home() {
         <div className="record-home__clock"><RecordDial traces={traces} now={now} onSelect={setPreview} /><button className="record-home__clock-expand" aria-label={translate("查看钟盘")} onClick={() => setDialOpen(true)}><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 3H3v4m10-4h4v4M3 13v4h4m10-4v4h-4" /></svg></button></div>
         <section aria-label={translate("进行中的记录")}>
           <div className="record-home__section"><h2>{ongoing.every(t => t.category === 'book') ? translate("正在读") : translate("进行中")}</h2><span>{ongoing.length > 0 ? translate("{0} 项", [ongoing.length]) : ''}</span></div>
-          {ongoing.length ? <div className="record-home__ongoing">{ongoing.map(t => <article key={t.id} className="reading-row"><button className="reading-row__open" onClick={() => setPreview(t)} aria-label={translate("查看{0}", [t.memory])}><TraceThumb trace={t} width={64} /></button><div className="reading-row__body"><button className="reading-row__title" onClick={() => setPreview(t)}>{t.memory}</button>{t.subtitle && <p>{t.subtitle}</p>}<span className="reading-row__date">{translate('{0}开始', [t.occurredAt.toLocaleDateString(uiLocale(),{month:'long',day:'numeric'})])}</span><div className="reading-row__actions"><button aria-pressed={marked.has(t.id)} onClick={() => toggleSession(t.id,todayKey)}>{marked.has(t.id) ? translate("今日已记录") : translate("记录今天")}</button><button aria-label={translate("完成{0}", [t.memory])} onClick={() => changeSpanStatus(t.id,'finished')}>{t.category === 'book' ? translate("读完") : translate("完成")}</button></div></div></article>)}</div> : <p className="record-home__empty">{translate("暂无进行中的记录")}</p>}
+          {ongoing.length ? (
+            <div className="record-home__ongoing">
+              {ongoing.map((trace, index) => (
+                <article key={trace.id} className="reading-row" style={{ '--cover-tilt': `${[-5, 4, -3, 5][index % 4]}deg` }}>
+                  <button className="reading-row__open" onClick={() => setPreview(trace)} aria-label={translate('查看{0}', [trace.memory])}>
+                    <TraceThumb trace={trace} width={104} />
+                  </button>
+                  <button className="reading-row__title" onClick={() => setPreview(trace)}>{trace.memory}</button>
+                  <div className="reading-row__actions">
+                    <button aria-pressed={marked.has(trace.id)} onClick={() => toggleSession(trace.id, todayKey)}>
+                      {marked.has(trace.id) ? translate('今日已记录') : translate('记录今天')}
+                    </button>
+                    <button aria-label={translate('完成{0}', [trace.memory])} onClick={() => changeSpanStatus(trace.id, 'finished')}>
+                      {trace.category === 'book' ? translate('读完') : translate('完成')}
+                    </button>
+                  </div>
+                </article>
+              ))}
+            </div>
+          ) : <p className="record-home__empty">{translate('暂无进行中的记录')}</p>}
+
         </section>
         <Link className="record-home__annual" to="/annual"><strong>{translate("{0} 年度收藏", [year])}</strong><span>{translate("书籍")} {counts[0]}{translate("· 影视")}{counts[1]}{translate("· 音乐")}{counts[2]}<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h14m-5-5 5 5-5 5" /></svg></span></Link>
       </main>

@@ -130,11 +130,10 @@ components:
     backgroundColor: "{colors.accent}"
     textColor: "{colors.on-accent}"
     rounded: "{rounded.control}"
-  card-reading:
-    backgroundColor: "{colors.surface}"
+  cover-reading:
     textColor: "{colors.ink}"
-    rounded: "{rounded.control}"
-    padding: "15px"
+    padding: "5px"
+    shadow: "3px 12px 20px ink at 18%"
   navigation:
     backgroundColor: "{colors.bg}"
     textColor: "{colors.muted}"
@@ -171,7 +170,7 @@ The default palette combines pale green stone surfaces with deep teal text and a
 ### Neutral
 - **Green stone** (`bg`): application canvas and field fill.
 - **Light paper** (`paper`): recording dialogs, sheets, and annual export controls.
-- **Green panel** (`surface`): ongoing-record panels and cover fallback surfaces.
+- **Green panel** (`surface`): cover fallback surfaces. Home ongoing records float directly on the canvas, with no enclosing panel.
 - **Muted green text** (`muted`): dates, subtitles, hints, and inactive navigation.
 - **Tinted separator** (`line`): row dividers, navigation border, and field outlines.
 
@@ -203,7 +202,7 @@ Both `sans` and the retained `serif` alias resolve to this same family. Ordinary
 
 The app shell is centered and capped at 430px. Its content flexes within the available height; each page scrolls above bottom navigation. The primary horizontal gutter is 22px, with 24px used by timeline groups and settings sections. Header top padding is 26px. The appearance section starts with 24px of top separation. These are existing component dimensions, not a universal grid.
 
-Review rows use a fixed date column (30px), a horizontal gap (14px), cover, and flexible title/metadata. Ongoing home covers are 64px wide. The home Roman clock is centered below the date, up to 280px wide, with directly operable record points and a separate expansion control. Below 350px the home gutter becomes 18px and the clock is capped at 260px while staying within available width. The expanded dial uses the available dialog width (up to 560px with 12px side padding), followed by an accessible recent-seven-day record list.
+Review rows use a fixed date column (30px), a horizontal gap (14px), cover, and flexible title/metadata. Ongoing home covers are 104px wide, reduced to 92px on narrow phones. The home Roman clock is centered below the date, up to 280px wide, with directly operable record points and a separate expansion control. Below 350px the home gutter becomes 18px and the clock is capped at 260px while staying within available width. The expanded dial uses the available dialog width (up to 560px with 12px side padding), followed by an accessible recent-seven-day record list.
 
 Bottom navigation allocates each destination a minimum 64px width and 48px height. It includes bottom safe-area padding. New-record actions and ordinary form controls use approximately 44–46px minimum heights; compact status controls retain their observed smaller heights.
 
@@ -224,7 +223,7 @@ The preview enters with a short upward movement (12px over 0.2s); quick-add uses
 
 ## Shapes
 
-Ordinary controls, input fields, reading panels, and segments share modest corners (`control`). Smaller options use `compact`; entry containers use `panel`; previews, clock, and poster dialogs use `dialog`. The quick-add sheet has `sheet` corners only on its upper edge. Clock and palette swatches remain circular. Annual covers keep their natural rectangular or square silhouette.
+Ordinary controls, input fields, segments share modest corners (`control`). Smaller options use `compact`; entry containers use `panel`; previews, clock, and poster dialogs use `dialog`. The quick-add sheet has `sheet` corners only on its upper edge. Clock and palette swatches remain circular. Annual covers keep their natural rectangular or square silhouette.
 
 Borders are generally 1px and theme-derived. Focus uses a 2px accent outline with 4px offset globally; recording fields use 2px offset. Icons are thin outlined SVGs, generally 16–24px; bottom navigation uses a 1.4px stroke.
 
@@ -268,3 +267,5 @@ Review aligns dates in a fixed-width column before cover and title. Dates are co
 - **Don't** add quotes, lyrical headings, emotional prompts, or personified empty states.
 - **Don't** add shelf boards, film perforations, or record decorations to cover grids.
 - **Don't** replace user palette, night, or annual star-map preferences with fixed default colors.
+
+Home ongoing records use two staggered columns of 104px covers (92px on narrow phones), slight alternating rotation and a soft offset cover shadow. Titles and visible log/finish controls stay upright. Missing covers use the existing category symbol. This user-confirmed floating treatment is limited to current reading; review retains aligned date lists.
