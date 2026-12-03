@@ -70,6 +70,11 @@ Type a title and Light In Midnight looks it up across books, films, series and m
 Open **Home → 年度收藏** to browse an entire year's books, films/series, and music.
 All categories use a minimal cover grid: portrait covers for books and films, square covers for music. Pages and exported posters contain factual record information only, with no quotes or decorative slogans.
 
+<p align="center">
+  <a href="docs/mockups/annual-books-export.png"><img src="docs/mockups/annual-books-export.png" alt="年度书单 PNG 导出示例：2026 年读完 6 本书，包含书籍封面、书名与完成月份" width="600" /></a><br/>
+  <em>年度书单导出示例 · 示例数据 · 含年度总数与完成月份，点击查看原图</em>
+</p>
+
 - Choose a year and hide individual works before exporting; the preview and downloaded PNG are identical.
 - Open **视图** in the top-right corner to adjust cover size, or use **一屏显示** to fit the complete category into the viewport for screenshots. The overview shows completion months under book covers. View size does not change the fixed four-column PNG layout.
 - Books and lasting film/series records count in their **completion year**; ongoing/paused records are excluded. Single-day legacy records count on their encounter date. Music counts on its encounter date.
