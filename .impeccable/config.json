@@ -8,6 +8,12 @@
         "value": "noto serif sc",
         "createdAt": "2026-12-03T07:08:35.896Z",
         "reason": "Agent: src/lib/annualPoster.js intentionally uses Noto Serif SC for the existing PNG poster export; this is an export-specific typeface, separate from the application UI and Roman dial."
+      },
+      {
+        "rule": "design-system-font",
+        "value": "cormorant garamond",
+        "createdAt": "2026-12-03T07:50:55.121Z",
+        "reason": "User confirmed: restore the original italic serif date, Renaissance clock and glowing star map from screenshots on 2026-12-03. Cormorant Garamond is documented as the art-serif in DESIGN.md."
       }
     ]
   }

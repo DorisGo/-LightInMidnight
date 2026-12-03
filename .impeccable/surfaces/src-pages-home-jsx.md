@@ -22,3 +22,5 @@ FIRST VIEWPORT: Mobile header holds product name and 新增. Date sits above a c
 FORM: Monthly film programme, candidate 4, seed:68468b3c4253db29. User chose the date-list sketch; translate only palette, type, density and aligned dates into normal app controls.
 
 FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance
+
+LATEST USER OVERRIDE: Restore the original Renaissance dial and italic serif date from screenshots, plus the original circular glowing annual sky with central year. Use the original three palettes as additional options alongside current themes. Retain floating covers, language switching, factual copy, annual poster behavior and keyboard-operable records. This overrides earlier stripped clock and fixed blue-field styling.

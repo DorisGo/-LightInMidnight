@@ -16,6 +16,7 @@ export function setLanguage(value) {
 if (typeof document !== 'undefined') document.documentElement.lang = uiLocale()
 
 const english = {
+  '米白、靛紫与暖金':'Ivory, indigo and warm gold', '米白、靛紫与午夜蓝':'Ivory, indigo and midnight blue', '旧纸、棕墨与琥珀金':'Old paper, brown ink and amber gold',
   '{0} 个封面缺失或无法用于导出，已替换为标题卡片，作品数不受影响。': '{0} covers unavailable for export. Title cards replace them; the total is unchanged.',
   '共 {0} 件作品 · {1} 张海报': '{0} works · {1} posters', '保存本张 PNG': 'Save this PNG', '保存 PNG': 'Save PNG',
   '进行中':'In progress', '今天完成':'Finish today', '今天搁置':'Pause today', '今天':'Today', '昨天':'Yesterday', '{0}开始':'Started {0}',

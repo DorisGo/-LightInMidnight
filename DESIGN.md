@@ -28,6 +28,9 @@ colors:
   night-star: "#f4f1e6"
   night-glow: "#cfebf0"
 typography:
+  art-serif:
+    fontFamily: "Cormorant Garamond, Noto Serif SC, Georgia, serif"
+    fontStyle: "italic"
   headline:
     fontFamily: "DM Sans, Noto Sans SC, system-ui, sans-serif"
     fontSize: "24px"
@@ -59,19 +62,19 @@ typography:
     fontWeight: 400
   dial-numeral:
     fontFamily: "Cinzel, Times New Roman, serif"
-    fontSize: "11.5px"
+    fontSize: "7.4px"
     fontWeight: 400
   dial-quarter:
     fontFamily: "Cinzel, Times New Roman, serif"
-    fontSize: "14px"
-    fontWeight: 500
+    fontSize: "8.6px"
+    fontWeight: 600
   dial-time:
-    fontFamily: "Cinzel, Times New Roman, serif"
-    fontSize: "19px"
+    fontFamily: "Cormorant Garamond, Noto Serif SC, Georgia, serif"
+    fontSize: "8.4cqw"
     fontWeight: 400
   sky-year:
-    fontFamily: "Cinzel, Times New Roman, serif"
-    fontSize: "23px"
+    fontFamily: "Cormorant Garamond, Noto Serif SC, Georgia, serif"
+    fontSize: "30px"
     fontWeight: 400
 rounded:
   compact: "4px"
@@ -187,7 +190,7 @@ Indigo and amber are user-selectable palette alternatives, not additional simult
 
 **Display Font / Body Font:** DM Sans, Noto Sans SC, system-ui, sans-serif.
 
-Both `sans` and the retained `serif` alias resolve to this same family. Ordinary interface hierarchy uses size, medium weight, and modest negative tracking. The user-requested Roman dial has a separate Cinzel voice for numerals and time; the sky year shares that local voice.
+Both `sans` and the retained `serif` alias resolve to this same family. Ordinary interface hierarchy uses size, medium weight, and modest negative tracking. The restored Roman dial uses Cinzel numerals; its central time, the italic home date and annual sky year use the intentional Cormorant Garamond / Noto Serif SC art-serif.
 
 ### Hierarchy
 - **Headline:** page headings use the headline token; the home date is a separate local treatment (20px, weight 500, line-height 1.4, tracking −0.025em).
@@ -269,3 +272,7 @@ Review aligns dates in a fixed-width column before cover and title. Dates are co
 - **Don't** replace user palette, night, or annual star-map preferences with fixed default colors.
 
 Home ongoing records use two staggered columns of 104px covers (92px on narrow phones), slight alternating rotation and a soft offset cover shadow. Titles and visible log/finish controls stay upright. Missing covers use the existing category symbol. This user-confirmed floating treatment is limited to current reading; review retains aligned date lists.
+
+## Restored original clock and sky
+
+User confirmed the original Renaissance clock, Cormorant Garamond italic date and softly glowing circular annual sky in the supplied screenshots. Home now uses the original rosette, inner Roman chapter ring, outer day rings, sun/moon ornaments and central time at up to 330px. The annual sky restores a centered serif year, factual record count, radial placement and subtle twinkling halos; reduced motion disables twinkling. Candle, Indigo and Amber original themes are available alongside Teal, Blue gray and Warm brown under distinct persisted palette IDs. Cormorant Garamond and Noto Serif SC are intentional art typography; ordinary controls remain sans serif. No lyrical captions or quotes return. This section supersedes earlier compact-clock and blue-field-only descriptions.

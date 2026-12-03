@@ -9,15 +9,6 @@
 .record-home__clock{position:relative;width:min(280px,100%);margin:8px auto 10px;color:var(--accent)}
 .record-home__clock-expand{position:absolute;right:-16px;bottom:0;display:grid;place-items:center;width:44px;height:44px;color:var(--muted);border-radius:5px}
 .record-home__clock-expand svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.2}
-.record-dial{display:block;width:100%;overflow:visible;color:var(--accent)}
-.record-dial__face{fill:var(--paper)}.record-dial__rim{fill:none;stroke:currentColor;stroke-width:.8;opacity:.7}.record-dial__rim--inner{stroke-width:.45;opacity:.35}
-.record-dial__tick{stroke:currentColor;stroke-width:.6;opacity:.4}.record-dial__tick--hour{stroke-width:1;opacity:.8}
-.record-dial__roman{font-family:'Cinzel','Times New Roman',serif;font-size:11.5px;fill:currentColor;text-anchor:middle;dominant-baseline:central;font-weight:400;letter-spacing:.025em}.record-dial__roman--quarter{font-size:14px;font-weight:500}
-.record-dial__chapter{fill:none;stroke:currentColor;stroke-width:.55;opacity:.45}
-.record-dial__ring{fill:none;stroke:currentColor;stroke-width:.45;stroke-dasharray:.7 3;opacity:.18}.record-dial__ring--today{stroke-dasharray:none;opacity:.35}
-.record-dial__hand{fill:currentColor;pointer-events:none}.record-dial__lozenge{fill:var(--paper);stroke:currentColor;stroke-width:.8}.record-dial__pin{fill:currentColor}.record-dial__pin-center{fill:var(--paper)}
-.record-dial__time{font-family:'Cinzel','Times New Roman',serif;font-size:19px;letter-spacing:.055em;fill:currentColor;text-anchor:middle;font-variant-numeric:tabular-nums}
-.record-dial__record{cursor:pointer}.record-dial__hit{fill:transparent}.record-dial__dot{fill:var(--muted);stroke:var(--paper);stroke-width:1.6;pointer-events:none}.record-dial__dot--today{fill:var(--accent)}.record-dial__record:hover .record-dial__dot,.record-dial__record:focus-visible .record-dial__dot{stroke:var(--accent);stroke-width:2.6}
 .record-home__section{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:21px 0 11px;min-height:25px}
 .record-home__section h2{font-size:17px;font-weight:500}.record-home__section>a,.record-home__section>span{color:var(--muted);font-size:12px}.record-home__section>a{padding:8px 0}
 .record-home__ongoing {
@@ -82,3 +73,15 @@
 .record-clock-dialog header,.record-clock-dialog>p{padding-left:12px;padding-right:12px}.record-clock-dialog__records{margin:0 12px 20px;border-top:1px solid var(--line)}.record-clock-dialog__records button{display:flex;align-items:baseline;gap:16px;width:100%;text-align:left;min-height:44px;padding:12px 0;border-bottom:1px solid var(--line)}.record-clock-dialog__records time{flex-shrink:0;font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums}.record-clock-dialog__records span{font-size:13px;overflow-wrap:anywhere}.record-clock-dialog>.record-home__add{margin-left:12px}
 
 .record-home__annual { flex-wrap: wrap; }
+
+.record-home__clock { width: min(330px, 100%); margin: 12px auto 22px; }
+.record-home__today { justify-content: center; text-align: center; margin-top: 24px; }
+.record-home__today h1 { font-family: var(--art-serif); font-size: 21px; font-weight: 400; font-style: italic; letter-spacing: 0; }
+.record-home__today p { font-size: 11px; margin-top: 2px; }
+.ren-dial { --serif: var(--art-serif); --home-star: var(--star); --home-glow: var(--star-glow); }
+[data-mode='paper'] .ren-dial { --home-star: var(--ink); --home-glow: 0; }
+.record-clock-dialog .clock-home__dial-wrap { max-width: none; }
+.record-home__clock .clock-home__dial-wrap { max-width: none; }
+@media(max-width:350px) { .record-home__clock { width: 100%; } }
+.record-clock-dialog { max-width: calc(100% - 12px); padding-inline: 6px; }
+.ren-dial .clock-home__time-digits { color: var(--ink); }

@@ -1,5 +1,5 @@
 /**
- * @typedef {'candle'|'indigo'|'amber'} Palette
+ * @typedef {'candle'|'indigo'|'amber'|'classic-candle'|'classic-indigo'|'classic-amber'} Palette
  * @typedef {'paper'|'night'} Mode
  * @typedef {'glow'|'atlas'} Sky
  * @typedef {{ palette: Palette, mode: Mode, sky: Sky }} Appearance
@@ -11,6 +11,9 @@ export const APPEARANCE_STORAGE_KEY = 'light-in-midnight-appearance'
 export const DEFAULT_APPEARANCE = { palette: 'candle', mode: 'paper', sky: 'glow' }
 
 export const PALETTE_OPTIONS = /** @type {{ value: Palette, label: string, hint: string, swatches: string[] }[]} */ ([
+  { value: 'classic-candle', label: 'Candle', hint: '米白、靛紫与暖金', swatches: ['#f6f2e9','#3f3d89','#f2b457'] },
+  { value: 'classic-indigo', label: 'Indigo', hint: '米白、靛紫与午夜蓝', swatches: ['#f5f5f0','#3f3d89','#15143a'] },
+  { value: 'classic-amber', label: 'Amber', hint: '旧纸、棕墨与琥珀金', swatches: ['#f4ede0','#5b3a1f','#f0a640'] },
   { value: 'candle', label: '青绿', hint: '浅石色与深青文字', swatches: ['#f4f6f3', '#203c40', '#355b58'] },
   { value: 'indigo', label: '蓝灰', hint: '冷白底与蓝灰文字', swatches: ['#f2f5f8', '#293e54', '#3c5877'] },
   { value: 'amber', label: '暖褐', hint: '浅暖灰与褐色文字', swatches: ['#f6f4ef', '#493f31', '#6f5940'] },
