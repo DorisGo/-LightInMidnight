@@ -42,6 +42,16 @@ Light In Midnight 记录你与书、电影、音乐、地点和日常的每一�
 外观设置
 </td>
 </tr>
+<tr>
+<td align="center">
+<a href="docs/screenshots/annual-collection.png"><img src="docs/screenshots/annual-collection.png" alt="Light In Midnight · 年度收藏封面网格" width="260"/></a><br/>
+年度收藏
+</td>
+<td align="center">
+<a href="docs/screenshots/annual-poster.png"><img src="docs/screenshots/annual-poster.png" alt="Light In Midnight · 年度书单导出海报，含总数与完成月份" width="260"/></a><br/>
+年度海报导出
+</td>
+</tr>
 </table>
 
 ---
@@ -70,10 +80,6 @@ Type a title and Light In Midnight looks it up across books, films, series and m
 Open **Home → 年度收藏** to browse an entire year's books, films/series, and music.
 All categories use a minimal cover grid: portrait covers for books and films, square covers for music. Pages and exported posters contain factual record information only, with no quotes or decorative slogans.
 
-<p align="center">
-  <a href="docs/mockups/annual-books-export.png"><img src="docs/mockups/annual-books-export.png" alt="年度书单 PNG 导出示例：2026 年读完 6 本书，包含书籍封面、书名与完成月份" width="600" /></a><br/>
-  <em>年度书单导出示例 · 示例数据 · 含年度总数与完成月份，点击查看原图</em>
-</p>
 
 - Choose a year and hide individual works before exporting; the preview and downloaded PNG are identical.
 - Open **视图** in the top-right corner to adjust cover size, or use **一屏显示** to fit the complete category into the viewport for screenshots. The overview shows completion months under book covers. View size does not change the fixed four-column PNG layout.
